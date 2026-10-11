@@ -1,0 +1,2052 @@
+{
+  "batchcomplete": "",
+  "query": {
+    "pages": {
+      "10799400": {
+        "pageid": 10799400,
+        "ns": 6,
+        "title": "File:Chicken Biryani.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1748620,
+            "width": 3456,
+            "height": 2304,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Chicken_Biryani.jpg/1280px-Chicken_Biryani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1000,
+            "thumbheight": 667,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Chicken_Biryani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Chicken_Biryani.jpg/1280px-Chicken_Biryani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1000,
+              "height": 667,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Chicken_Biryani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Chicken_Biryani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Chicken_Biryani.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=10799400",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2010-12-28 05:55:16",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Chicken Biryani",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GFDL|Chicken biryani|CC-BY-SA-3.0,2.5,2.0,1.0|License migration redundant|Self-published work",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Description: Sri Lankan Chicken Biryani",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "4 November 2007 (original upload date)",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<bdi lang=\"en\" dir=\"ltr\">Transferred from <span class=\"plainlinks\"><a class=\"external text\" data-mw-original-href=\"//en.wikipedia.org\" href=\"https://en.wikipedia.org\">en.wikipedia</a></span> to Commons.</bdi>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Shehal Joseph (<a href=\"https://en.wikipedia.org/wiki/User:Shehal\" class=\"extiw\" title=\"en:User:Shehal\">Shehal</a> at <a class=\"external text\" data-mw-original-href=\"http://en.wikipedia.org\" href=\"https://en.wikipedia.org\">en.wikipedia</a>).Later version was uploaded by <a href=\"https://en.wikipedia.org/wiki/User:Jbarta\" class=\"extiw\" title=\"en:User:Jbarta\">Jbarta</a> at <a class=\"external text\" data-mw-original-href=\"http://en.wikipedia.org\" href=\"https://en.wikipedia.org\">en.wikipedia</a>.",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Attribution": {
+                "value": "<a href=\"https://en.wikipedia.org/wiki/User:Shehal\" class=\"extiw\" title=\"wikipedia:User:Shehal\">Shehal</a> at <a href=\"https://en.wikipedia.org/wiki/\" class=\"extiw\" title=\"wikipedia:\">English Wikipedia</a>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "44266816": {
+        "pageid": 44266816,
+        "ns": 6,
+        "title": "File:Chicken Biryani - Kolkata 2015-10-10 5334.JPG",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 10071506,
+            "width": 4000,
+            "height": 4775,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Chicken_Biryani_-_Kolkata_2015-10-10_5334.JPG/1280px-Chicken_Biryani_-_Kolkata_2015-10-10_5334.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1000,
+            "thumbheight": 1194,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Chicken_Biryani_-_Kolkata_2015-10-10_5334.JPG/3840px-Chicken_Biryani_-_Kolkata_2015-10-10_5334.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Chicken_Biryani_-_Kolkata_2015-10-10_5334.JPG/1280px-Chicken_Biryani_-_Kolkata_2015-10-10_5334.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1000,
+              "height": 1194,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Chicken_Biryani_-_Kolkata_2015-10-10_5334.JPG/3840px-Chicken_Biryani_-_Kolkata_2015-10-10_5334.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Chicken_Biryani_-_Kolkata_2015-10-10_5334.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Chicken_Biryani_-_Kolkata_2015-10-10_5334.JPG",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=44266816",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-10-16 08:54:18",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Chicken Biryani - Kolkata 2015-10-10 5334",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GFDL|Chicken biryani|Personality rights warning|License migration redundant|Self-published work|Photographs by Biswarup Ganguly|India photographs taken on 2015-10-10|Kolkata chicken biryani",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "This shot was taken during the Apeejay Bangla Sahitya Utsab or Bengali Literary Festival at the Oxford Bookstore, 15 Park Street, Kolkata. The eight hours long one day festival was organaised by the Oxford Bookstore and the Patra Bharati - a publishing company. About two hundred literature lovers with eminent personalities were present at the public event. Wikipedia Kolkata community and local bloggers were also supported the programme.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2015-10-10 14:34:53",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Gangulybiswarup\" title=\"User:Gangulybiswarup\">Biswarup Ganguly</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "You may select the license of your choice.",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Attribution": {
+                "value": "Biswarup Ganguly",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "personality",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "40990265": {
+        "pageid": 40990265,
+        "ns": 6,
+        "title": "File:Chicken Hyderabadi Biryani.JPG",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1385746,
+            "width": 4288,
+            "height": 2848,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Chicken_Hyderabadi_Biryani.JPG/1280px-Chicken_Hyderabadi_Biryani.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1000,
+            "thumbheight": 664,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Chicken_Hyderabadi_Biryani.JPG/3840px-Chicken_Hyderabadi_Biryani.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Chicken_Hyderabadi_Biryani.JPG/1280px-Chicken_Hyderabadi_Biryani.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1000,
+              "height": 664,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Chicken_Hyderabadi_Biryani.JPG/3840px-Chicken_Hyderabadi_Biryani.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Chicken_Hyderabadi_Biryani.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Chicken_Hyderabadi_Biryani.JPG",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=40990265",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-06-15 18:21:16",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Chicken Hyderabadi Biryani",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Chicken biryani|Self-published work|Images from Wiki Loves Food 2015|Uploaded via Campaign:wlf|Hyderabadi chicken biryani",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "{Wiki Loves Food 2015",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2014-09-24 14:27:18",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Dheerajk88&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Dheerajk88 (page does not exist)\">Dheerajk88</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "138086840": {
+        "pageid": 138086840,
+        "ns": 6,
+        "title": "File:Egg Biryani in a restaurant.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2417330,
+            "width": 2592,
+            "height": 4608,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Egg_Biryani_in_a_restaurant.jpg/1280px-Egg_Biryani_in_a_restaurant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1000,
+            "thumbheight": 1778,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Egg_Biryani_in_a_restaurant.jpg/1920px-Egg_Biryani_in_a_restaurant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Egg_Biryani_in_a_restaurant.jpg/1280px-Egg_Biryani_in_a_restaurant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1000,
+              "height": 1778,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Egg_Biryani_in_a_restaurant.jpg/1920px-Egg_Biryani_in_a_restaurant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Egg_Biryani_in_a_restaurant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Egg_Biryani_in_a_restaurant.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=138086840",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-09-25 08:50:48",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Egg Biryani in a restaurant",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Self-published work|Egg biryani",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Egg Biryani is a popular India food found in most of the Restaurant.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2023-09-24 14:15:55",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Medhi_jyoti\" title=\"User:Medhi jyoti\">Medhi jyoti</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "22668368": {
+        "pageid": 22668368,
+        "ns": 6,
+        "title": "File:Flickr - Official U.S. Navy Imagery - Seabees participate in a Zumba dance-exercise session as part of Sexual Assault Awareness Month..jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2561896,
+            "width": 4288,
+            "height": 2848,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Flickr_-_Official_U.S._Navy_Imagery_-_Seabees_participate_in_a_Zumba_dance-exercise_session_as_part_of_Sexual_Assault_Awareness_Month..jpg/1280px-Flickr_-_Official_U.S._Navy_Imagery_-_Seabees_participate_in_a_Zumba_dance-exercise_session_as_part_of_Sexual_Assault_Awareness_Month..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1000,
+            "thumbheight": 664,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Flickr_-_Official_U.S._Navy_Imagery_-_Seabees_participate_in_a_Zumba_dance-exercise_session_as_part_of_Sexual_Assault_Awareness_Month..jpg/3840px-Flickr_-_Official_U.S._Navy_Imagery_-_Seabees_participate_in_a_Zumba_dance-exercise_session_as_part_of_Sexual_Assault_Awareness_Month..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Flickr_-_Official_U.S._Navy_Imagery_-_Seabees_participate_in_a_Zumba_dance-exercise_session_as_part_of_Sexual_Assault_Awareness_Month..jpg/1280px-Flickr_-_Official_U.S._Navy_Imagery_-_Seabees_participate_in_a_Zumba_dance-exercise_session_as_part_of_Sexual_Assault_Awareness_Month..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1000,
+              "height": 664,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Flickr_-_Official_U.S._Navy_Imagery_-_Seabees_participate_in_a_Zumba_dance-exercise_session_as_part_of_Sexual_Assault_Awareness_Month..jpg/3840px-Flickr_-_Official_U.S._Navy_Imagery_-_Seabees_participate_in_a_Zumba_dance-exercise_session_as_part_of_Sexual_Assault_Awareness_Month..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Flickr_-_Official_U.S._Navy_Imagery_-_Seabees_participate_in_a_Zumba_dance-exercise_session_as_part_of_Sexual_Assault_Awareness_Month..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Flickr_-_Official_U.S._Navy_Imagery_-_Seabees_participate_in_a_Zumba_dance-exercise_session_as_part_of_Sexual_Assault_Awareness_Month..jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=22668368",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2012-11-13 16:50:13",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Flickr - Official U.S. Navy Imagery - Seabees participate in a Zumba dance-exercise session as part of Sexual Assault Awareness Month.",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Nikon D300s|PD US Navy|Flickr images reviewed by FlickreviewR|Flickr images missing SDC creator|CC-PD-Mark|Images from United States Navy to check|Photographs by the United States Navy|Flickr images missing SDC published in",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<p>HELMAND PROVINCE, Afghanistan (April 28, 2012) Seabees assigned to Naval Mobile Construction Battalion (NMCB) 11 participate in a Zumba dance-exercise session, led by Alexandria V. Hobbs, Cpl. Kerry-Ann S. Gooden, and Staff Sgt. India V. Middleton, as part of Sexual Assault Awareness Month, to heighten awareness of the problem of sexual assault. NMCB-11, homeported in Gulfport, Miss., is deployed to Afghanistan to conduct general, mobility, survivability engineering operations, defensive operations, Afghan National Army partnering and detachment of units in combined and joint operations area, Afghanistan. (U.S. Navy photo by Mass Communication Specialist 1st Class Jonathan Carmichael/Released)\n120428-N-UH337-061\nJoin the conversation\n<a rel=\"nofollow\" class=\"external text\" data-mw-original-href=\"http://www.facebook.com/USNavy\" href=\"https://www.facebook.com/USNavy\">www.facebook.com/USNavy</a>\n<a rel=\"nofollow\" class=\"external text\" href=\"https://twitter.com/USNavy\">www.twitter.com/USNavy</a>\n</p>\n<a rel=\"nofollow\" class=\"external text\" href=\"http://navylive.dodlive.mil\">navylive.dodlive.mil</a>",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2012-04-28 14:25",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/usnavy/7131714441/\">Seabees participate in a Zumba dance-exercise session as part of Sexual Assault Awareness Month.</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<p><a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/56594044@N06\">Official Navy Page</a> from United States of America\n</p>\nMC1 Jonathan Carmichael/U.S. Navy",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<div>\n<p><a rel=\"nofollow\" class=\"external text\" href=\"http://wikipedia.ramselehof.de/flinfo.php\">Flinfo</a> has extracted the license below from the metadata of the image (tag \"XMP-xmp:Description\" contained \"U.S. Navy photo\"). The license visible at Flickr was \"Attribution License\".\n</p>\n</div>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "40893365": {
+        "pageid": 40893365,
+        "ns": 6,
+        "title": "File:Mutton biryani.JPG",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 5284205,
+            "width": 4608,
+            "height": 2592,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Mutton_biryani.JPG/1280px-Mutton_biryani.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1000,
+            "thumbheight": 563,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Mutton_biryani.JPG/3840px-Mutton_biryani.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Mutton_biryani.JPG/1280px-Mutton_biryani.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1000,
+              "height": 563,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Mutton_biryani.JPG/3840px-Mutton_biryani.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Mutton_biryani.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Mutton_biryani.JPG",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=40893365",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-06-11 02:42:12",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Mutton biryani",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Self-published work|Images from Wiki Loves Food 2015|Uploaded via Campaign:wlf|Hyderabadi mutton biryani",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Hyderabad mutton biryani.  hyderabad",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2015-06-08 21:44:24",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Bhaskaranaidu\" title=\"User:Bhaskaranaidu\">Bhaskaranaidu</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "30633833": {
+        "pageid": 30633833,
+        "ns": 6,
+        "title": "File:Participants of a Crossfit Undisclosed workout perform jumping jacks at Al Udeid Air Base in Qatar Jan. 8, 2014 140108-F-AM664-001.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 3646610,
+            "width": 4336,
+            "height": 2976,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Participants_of_a_Crossfit_Undisclosed_workout_perform_jumping_jacks_at_Al_Udeid_Air_Base_in_Qatar_Jan._8%2C_2014_140108-F-AM664-001.jpg/1280px-Participants_of_a_Crossfit_Undisclosed_workout_perform_jumping_jacks_at_Al_Udeid_Air_Base_in_Qatar_Jan._8%2C_2014_140108-F-AM664-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1000,
+            "thumbheight": 686,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Participants_of_a_Crossfit_Undisclosed_workout_perform_jumping_jacks_at_Al_Udeid_Air_Base_in_Qatar_Jan._8%2C_2014_140108-F-AM664-001.jpg/3840px-Participants_of_a_Crossfit_Undisclosed_workout_perform_jumping_jacks_at_Al_Udeid_Air_Base_in_Qatar_Jan._8%2C_2014_140108-F-AM664-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Participants_of_a_Crossfit_Undisclosed_workout_perform_jumping_jacks_at_Al_Udeid_Air_Base_in_Qatar_Jan._8%2C_2014_140108-F-AM664-001.jpg/1280px-Participants_of_a_Crossfit_Undisclosed_workout_perform_jumping_jacks_at_Al_Udeid_Air_Base_in_Qatar_Jan._8%2C_2014_140108-F-AM664-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1000,
+              "height": 686,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Participants_of_a_Crossfit_Undisclosed_workout_perform_jumping_jacks_at_Al_Udeid_Air_Base_in_Qatar_Jan._8%2C_2014_140108-F-AM664-001.jpg/3840px-Participants_of_a_Crossfit_Undisclosed_workout_perform_jumping_jacks_at_Al_Udeid_Air_Base_in_Qatar_Jan._8%2C_2014_140108-F-AM664-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Participants_of_a_Crossfit_Undisclosed_workout_perform_jumping_jacks_at_Al_Udeid_Air_Base_in_Qatar_Jan._8%2C_2014_140108-F-AM664-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Participants_of_a_Crossfit_Undisclosed_workout_perform_jumping_jacks_at_Al_Udeid_Air_Base_in_Qatar_Jan._8,_2014_140108-F-AM664-001.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=30633833",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-01-15 14:31:16",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Participants of a Crossfit Undisclosed workout perform jumping jacks at Al Udeid Air Base in Qatar Jan. 8, 2014 140108-F-AM664-001",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Nikon D800|PD US Military|CrossFit|Jumping jack (exercise)|Files created by the United States Air Force with known IDs|Images from DoD uploaded by F\u00e6|Photographs taken on 2014-01-08|United States Armed Forces at Al Udeid Air Base",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Participants of a Crossfit Undisclosed workout perform jumping jacks at Al Udeid Air Base in Qatar Jan. 8, 2014. Crossfit Undisclosed, which was started in May 2013, hosted four classes a day and provided U.S. Service members an alternative to a mundane workout routine.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "Taken on\u00a08 January 2014",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"http://www.defenseimagery.mil/imageRetrieve.action?guid=b93d7267135ea4d45c1424382334c2178bd36d1b&amp;t=2\">http://www.defenseimagery.mil/imageRetrieve.action?guid=b93d7267135ea4d45c1424382334c2178bd36d1b&amp;t=2</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "SrA Jared Trimarchi",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "Public domain photograph from defenseimagery.mil.",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "10684272": {
+        "pageid": 10684272,
+        "ns": 6,
+        "title": "File:Prawn Biryani.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1704019,
+            "width": 3648,
+            "height": 2736,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Prawn_Biryani.jpg/1280px-Prawn_Biryani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1000,
+            "thumbheight": 750,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Prawn_Biryani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Prawn_Biryani.jpg/1280px-Prawn_Biryani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1000,
+              "height": 750,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Prawn_Biryani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Prawn_Biryani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Prawn_Biryani.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=10684272",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2010-06-20 13:16:22",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Prawn Biryani",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Biryani|GFDL|License migration redundant|Self-published work|Prawn biryani",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Indian spicy rice dish cooked with shrimp and curry (<i>Prawn Biryani</i>)",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2010-06-20",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Number55\" title=\"User:Number55\">Number55</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "25523121": {
+        "pageid": 25523121,
+        "ns": 6,
+        "title": "File:U.S. Navy retired Parachute Rigger 3rd Class Michael Johnson works out with the freestyle stroke during Wounded Warriors swim practice at Scott Pool 121114-F-ZB240-0745.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 3108080,
+            "width": 2136,
+            "height": 1603,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/U.S._Navy_retired_Parachute_Rigger_3rd_Class_Michael_Johnson_works_out_with_the_freestyle_stroke_during_Wounded_Warriors_swim_practice_at_Scott_Pool_121114-F-ZB240-0745.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1000,
+            "thumbheight": 750,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/c/ca/U.S._Navy_retired_Parachute_Rigger_3rd_Class_Michael_Johnson_works_out_with_the_freestyle_stroke_during_Wounded_Warriors_swim_practice_at_Scott_Pool_121114-F-ZB240-0745.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/U.S._Navy_retired_Parachute_Rigger_3rd_Class_Michael_Johnson_works_out_with_the_freestyle_stroke_during_Wounded_Warriors_swim_practice_at_Scott_Pool_121114-F-ZB240-0745.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1000,
+              "height": 750,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/c/ca/U.S._Navy_retired_Parachute_Rigger_3rd_Class_Michael_Johnson_works_out_with_the_freestyle_stroke_during_Wounded_Warriors_swim_practice_at_Scott_Pool_121114-F-ZB240-0745.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/U.S._Navy_retired_Parachute_Rigger_3rd_Class_Michael_Johnson_works_out_with_the_freestyle_stroke_during_Wounded_Warriors_swim_practice_at_Scott_Pool_121114-F-ZB240-0745.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:U.S._Navy_retired_Parachute_Rigger_3rd_Class_Michael_Johnson_works_out_with_the_freestyle_stroke_during_Wounded_Warriors_swim_practice_at_Scott_Pool_121114-F-ZB240-0745.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=25523121",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2013-04-09 11:44:15",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "U.S. Navy retired Parachute Rigger 3rd Class Michael Johnson works out with the freestyle stroke during Wounded Warriors swim practice at Scott Pool 121114-F-ZB240-0745",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "PD US Military|Front crawl|Parachute riggers|Files created by the United States Air Force with known IDs|Images from DoD uploaded by F\u00e6|Images from DoD uploaded by F\u00e6 (check needed)|Swimming at Pearl Harbor|Scott Pool|2012 Wounded Warrior Pacific Trials",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "U.S. Navy retired Parachute Rigger 3rd Class Michael Johnson works out with the freestyle stroke during Wounded Warriors swim practice at Scott Pool, Nov. 14, 2012, at Joint Base Pearl Harbor-Hickam, Hawaii. The 43 athletes competed in the first Wounded Warrior Pacific Trials.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2012-12-14",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"http://www.defenseimagery.mil/imageRetrieve.action?guid=ffa154b7f89f5a16180289f20fc347a36d763d33&amp;t=2\">http://www.defenseimagery.mil/imageRetrieve.action?guid=ffa154b7f89f5a16180289f20fc347a36d763d33&amp;t=2</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Staff Sgt. Mike Meares",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "Public domain photograph from defenseimagery.mil.",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "94426267": {
+        "pageid": 94426267,
+        "ns": 6,
+        "title": "File:Vegetable Biryani IMG 001.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 4610077,
+            "width": 6000,
+            "height": 4000,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Vegetable_Biryani_IMG_001.jpg/1280px-Vegetable_Biryani_IMG_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1000,
+            "thumbheight": 667,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Vegetable_Biryani_IMG_001.jpg/3840px-Vegetable_Biryani_IMG_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Vegetable_Biryani_IMG_001.jpg/1280px-Vegetable_Biryani_IMG_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1000,
+              "height": 667,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Vegetable_Biryani_IMG_001.jpg/3840px-Vegetable_Biryani_IMG_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Vegetable_Biryani_IMG_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Vegetable_Biryani_IMG_001.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=94426267",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-09-25 10:51:21",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Vegetable Biryani IMG 001",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Self-published work|Mixed vegetable biryani|Uploads by phadke09",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Veg Biryani",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2020-09-03 12:54:54",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Phadke09\" title=\"User:Phadke09\">Phadke09</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "23024904": {
+        "pageid": 23024904,
+        "ns": 6,
+        "title": "File:Virabhadrasana III from back.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1479092,
+            "width": 2704,
+            "height": 1515,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Virabhadrasana_III_from_back.jpg/1280px-Virabhadrasana_III_from_back.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1000,
+            "thumbheight": 560,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/4/45/Virabhadrasana_III_from_back.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Virabhadrasana_III_from_back.jpg/1280px-Virabhadrasana_III_from_back.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1000,
+              "height": 560,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/4/45/Virabhadrasana_III_from_back.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Virabhadrasana_III_from_back.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Virabhadrasana_III_from_back.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=23024904",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2012-12-06 16:44:17",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Virabhadrasana III from back",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Flickr images uploaded by Flickr upload bot|Virabhadrasana III",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<p>for Scavenge Challenge Group: 2. From yoga poses to balancing rocks, from checkbooks to diet, it's about staying in balance.\n</p>\nNo Headstand this time\u00a0;-)",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2012-07-28 17:16:34",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/Flickr\" class=\"mw-redirect\" title=\"Flickr\">Flickr</a>: <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/94212497@N00/7662328952\">balance</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/94212497@N00\">rosmary</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<table id=\"FlickrReview\" style=\"width:100%; margin:0.3em auto; text-align:start; background-color:var(--background-color-success-subtle,#d5fdf4); padding: 3px; border:1px solid var(--border-color-base,#a2a9b1); color:inherit;\" dir=\"ltr\" lang=\"en\">\n\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Checked_copyright_icon.svg/60px-Checked_copyright_icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"50\" height=\"48\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Checked_copyright_icon.svg/120px-Checked_copyright_icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"160\" data-file-height=\"153\"></span></span>\n</td>\n<td>This image, which was originally posted to <b><a href=\"https://en.wikipedia.org/wiki/Flickr\" class=\"extiw\" title=\"en:Flickr\">Flickr</a></b>, was uploaded to Commons using <b><a href=\"//commons.wikimedia.org/wiki/User:Flickr_upload_bot\" title=\"User:Flickr upload bot\">Flickr upload bot</a></b> on 6 December 2012, 10:50 by <span id=\"flickr_upload_bot_reviewer\"><b><a href=\"//commons.wikimedia.org/wiki/User:OrenBochman\" title=\"User:OrenBochman\">OrenBochman</a></b></span>. On that date, it was confirmed to be licensed under the terms of the license indicated.\n</td>\n<td><span typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Flickr_dots.svg/60px-Flickr_dots.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"50\" height=\"50\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Flickr_dots.svg/120px-Flickr_dots.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"512\" data-file-height=\"512\"></span></span>\n</td></tr></tbody></table>\n<div class=\"responsive-license-cc layouttemplate licensetpl\" dir=\"ltr\" lang=\"en\"><div class=\"rlicense-icons\"><span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"w:en:Creative Commons\"><img alt=\"w:en:Creative Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/120px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"90\" height=\"36\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/250px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"744\" data-file-height=\"300\"></span></span><br>\n<span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"attribution\"><img alt=\"attribution\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/40px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"24\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/60px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span></div><div class=\"rlicense-text\"><div class=\"rlicense-declaration\">This file is licensed under the <a href=\"https://en.wikipedia.org/wiki/en:Creative_Commons\" class=\"extiw\" title=\"w:en:Creative Commons\">Creative Commons</a> <a href=\"//creativecommons.org/licenses/by/2.0/deed.en\" class=\"extiw\" title=\"creativecommons:by/2.0/deed.en\">Attribution 2.0 Generic</a> license.</div><div class=\"rlicense-desc\" style=\"text-align:start;\" dir=\"ltr\" lang=\"en\">\n<dl><dd>You are free:\n<ul><li><b>to share</b> \u2013 to copy, distribute and transmit the work</li>\n<li><b>to remix</b> \u2013 to adapt the work</li></ul></dd>\n<dd>Under the following conditions:\n<ul><li><b>attribution</b> \u2013 You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.</li></ul></dd></dl>\n</div><span class=\"licensetpl_link\" style=\"display:none;\">https://creativecommons.org/licenses/by/2.0</span><span class=\"licensetpl_short\" style=\"display:none;\">CC BY 2.0 </span><span class=\"licensetpl_long\" style=\"display:none;\">Creative Commons Attribution 2.0 </span><span class=\"licensetpl_link_req\" style=\"display:none;\">true</span><span class=\"licensetpl_attr_req\" style=\"display:none;\">true</span></div></div>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "116616895": {
+        "pageid": 116616895,
+        "ns": 6,
+        "title": "File:Walkingexercise.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1190030,
+            "width": 4032,
+            "height": 3024,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Walkingexercise.jpg/1280px-Walkingexercise.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1000,
+            "thumbheight": 750,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Walkingexercise.jpg/3840px-Walkingexercise.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Walkingexercise.jpg/1280px-Walkingexercise.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1000,
+              "height": 750,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Walkingexercise.jpg/3840px-Walkingexercise.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Walkingexercise.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Walkingexercise.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=116616895",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-04-03 05:28:27",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Walkingexercise",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Sports medicine|Self-published work",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Walking for exercise",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2022-04-03",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Johnorchard&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Johnorchard (page does not exist)\">Johnorchard</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "63410895": {
+        "pageid": 63410895,
+        "ns": 6,
+        "title": "File:Woman walking in exercise clothing on Como lakefront.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 9265857,
+            "width": 2432,
+            "height": 5632,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Woman_walking_in_exercise_clothing_on_Como_lakefront.jpg/1280px-Woman_walking_in_exercise_clothing_on_Como_lakefront.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1000,
+            "thumbheight": 2316,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Woman_walking_in_exercise_clothing_on_Como_lakefront.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Woman_walking_in_exercise_clothing_on_Como_lakefront.jpg/1280px-Woman_walking_in_exercise_clothing_on_Como_lakefront.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1000,
+              "height": 2316,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Woman_walking_in_exercise_clothing_on_Como_lakefront.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Woman_walking_in_exercise_clothing_on_Como_lakefront.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Woman_walking_in_exercise_clothing_on_Como_lakefront.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=63410895",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-10-16 17:01:39",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Woman walking in exercise clothing on Como lakefront",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GFDL|21st-century women of Italy|Personality rights warning|License migration redundant|Fanny packs|Self-published work|Black and pink clothing, female|People with earphones|Media with estimated locations|Without consent|Women wearing sunglasses|Files with coordinates missing SDC location of creation|Italy photographs taken on 2016-06-23|June 2016 in Lombardy|Women of Como|Women wearing pink tank tops|Street photography in Italy|Lakefront of Como|Women wearing black leggings|Female humans walking",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "45.813110",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "9.079040",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "A woman walks along the lakefront in <a href=\"https://en.wikipedia.org/wiki/Como\" class=\"extiw\" title=\"w:Como\">Como</a> wearing bright magenta workout clothing and coordinating shoelaces",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2016-06-23",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Daniel_Case\" title=\"User:Daniel Case\">Daniel Case</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "You may select the license of your choice.",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "personality",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "34672033": {
+        "pageid": 34672033,
+        "ns": 6,
+        "title": "File:Cycling Amsterdam 03.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1470057,
+            "width": 2265,
+            "height": 1500,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Cycling_Amsterdam_03.jpg/1280px-Cycling_Amsterdam_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1000,
+            "thumbheight": 662,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/0/04/Cycling_Amsterdam_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Cycling_Amsterdam_03.jpg/1280px-Cycling_Amsterdam_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1000,
+              "height": 662,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/0/04/Cycling_Amsterdam_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Cycling_Amsterdam_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Cycling_Amsterdam_03.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=34672033",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-08-11 16:51:32",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Cycling Amsterdam 03",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Nikon D5100|EarPods|Personality rights warning|History of cycling in the Netherlands|People holding smartphones|Self-published work|People with earphones|Featured pictures of Amsterdam|Featured pictures of people of the Netherlands|Featured pictures of bicycles|Netherlands photographs taken on 2014-06-02|Featured pictures of women|Cycling in the 2010s|June 2014 in Amsterdam|Women with high-ponytails|Featured contemporary black and white photographs|Featured pictures of objects in the Netherlands|Women cycling|Featured pictures with panning|Panning of cyclists|Bicyclists of Amsterdam|One\u2010handed cycling|People cycling with mobile phones|People cycling without bicycle helmets",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "featured",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Cycling in Amsterdam",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2014-06-02 07:38:27",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Alfredo_Borba&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Alfredo Borba (page does not exist)\">Alfredo Borba</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "personality",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "30847571": {
+        "pageid": 30847571,
+        "ns": 6,
+        "title": "File:Jeera-rice.JPG",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1770554,
+            "width": 3072,
+            "height": 1728,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Jeera-rice.JPG/1280px-Jeera-rice.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1000,
+            "thumbheight": 563,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Jeera-rice.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Jeera-rice.JPG/1280px-Jeera-rice.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1000,
+              "height": 563,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Jeera-rice.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Jeera-rice.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Jeera-rice.JPG",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=30847571",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-01-28 06:17:20",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Jeera-rice",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Canon Digital IXUS 70|Jeera rice|Flickr images reviewed by FlickreviewR|Flickr images missing SDC source of file|Flickr images missing SDC Flickr photo ID|Flickr images missing SDC published in",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Jeera rice is an Indian recipe in which rice is cooked with cumin seeds (Jeera). The wonderful aroma of cumin seeds make this rice recipe very aromatic and mouth watering.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2014-01-13",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/soniagoyal/12184769974/\">https://www.flickr.com/photos/soniagoyal/12184769974/</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Sonia_Goyal_Jaipur\" title=\"User:Sonia Goyal Jaipur\">Sonia Goyal</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "150039252": {
+        "pageid": 150039252,
+        "ns": 6,
+        "title": "File:Kozhikode Biryani.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 12682810,
+            "width": 12216,
+            "height": 10624,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Kozhikode_Biryani.jpg/1280px-Kozhikode_Biryani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1000,
+            "thumbheight": 870,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Kozhikode_Biryani.jpg/3840px-Kozhikode_Biryani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Kozhikode_Biryani.jpg/1280px-Kozhikode_Biryani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1000,
+              "height": 870,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Kozhikode_Biryani.jpg/3840px-Kozhikode_Biryani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Kozhikode_Biryani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Kozhikode_Biryani.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=150039252",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-07-05 13:40:08",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kozhikode Biryani",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Self-published work|Uploaded with Mobile/Android|Files with coordinates missing SDC location of creation|Photographs taken on 2024-04-19|Malabar biryani",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "11.251737",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "75.778917",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Kozhikode Biryani from kerala.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "19 April 2024\u00a0(according to <span lang=\"en\" dir=\"ltr\"><a href=\"https://en.wikipedia.org/wiki/Exif\" class=\"extiw\" title=\"en:Exif\">Exif</a></span> data)",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Gannu03\" title=\"User:Gannu03\">Gannu03</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "40989168": {
+        "pageid": 40989168,
+        "ns": 6,
+        "title": "File:Lallaji ki Biryani, Lucknow.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1962332,
+            "width": 3264,
+            "height": 1836,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Lallaji_ki_Biryani%2C_Lucknow.jpg/1280px-Lallaji_ki_Biryani%2C_Lucknow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1000,
+            "thumbheight": 563,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/6/62/Lallaji_ki_Biryani%2C_Lucknow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Lallaji_ki_Biryani%2C_Lucknow.jpg/1280px-Lallaji_ki_Biryani%2C_Lucknow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1000,
+              "height": 563,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/6/62/Lallaji_ki_Biryani%2C_Lucknow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Lallaji_ki_Biryani%2C_Lucknow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Lallaji_ki_Biryani,_Lucknow.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=40989168",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-06-15 17:52:12",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Lallaji ki Biryani, Lucknow",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Self-published work|Images from Wiki Loves Food 2015|Uploaded via Campaign:wlf|Cuisine of Lucknow|Awadhi biryani",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Mughlai taste in the land of Nawabs Lucknow.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2015-04-30 17:33:19",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Twit_Rajat&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Twit Rajat (page does not exist)\">Twit Rajat</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "40987020": {
+        "pageid": 40987020,
+        "ns": 6,
+        "title": "File:Sindhi biryani.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 399597,
+            "width": 681,
+            "height": 1024,
+            "thumburl": "https://upload.wikimedia.org/wikipedia/commons/7/74/Sindhi_biryani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "thumbwidth": 1000,
+            "thumbheight": 1504,
+            "thumbattribs": {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/7/74/Sindhi_biryani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1000,
+              "height": 1504
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Sindhi_biryani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Sindhi_biryani.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=40987020",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-06-15 16:38:44",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Sindhi biryani",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Biryani|Sindhi cuisine|Self-published work|Images from Wiki Loves Food 2015|Uploaded via Campaign:wlf",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "This is a Sindhi style Biryani commonly called Tehri. Rather than the regular Biryani, Sindhi Biryani is more spicy and tasty. This one is a veg version made with soya chunks",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2015-02-20",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Radhikamprabhu82&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Radhikamprabhu82 (page does not exist)\">Radhikamprabhu82</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "27570690": {
+        "pageid": 27570690,
+        "ns": 6,
+        "title": "File:Thalassery biryani -1.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2931628,
+            "width": 2400,
+            "height": 1600,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Thalassery_biryani_-1.jpg/1280px-Thalassery_biryani_-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1000,
+            "thumbheight": 667,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Thalassery_biryani_-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Thalassery_biryani_-1.jpg/1280px-Thalassery_biryani_-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1000,
+              "height": 667,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Thalassery_biryani_-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Thalassery_biryani_-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Thalassery_biryani_-1.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=27570690",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-11-06 14:17:57",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Thalassery biryani -1",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Thalassery biryani|Biryani making",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Thalassery Biryani is the sole biryani variant of Kerala.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2008-01-01 00:08:11",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/shehal/2154191154/sizes/o/in/photostream/\">https://www.flickr.com/photos/shehal/2154191154/sizes/o/in/photostream/</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Sheetal",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.5",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.5",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.5",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.5",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

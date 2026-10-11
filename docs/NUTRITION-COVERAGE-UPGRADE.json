@@ -1,0 +1,12 @@
+{
+  "catalogue_records_audited": 16355,
+  "records_with_gap_estimates": 5675,
+  "methods": {
+    "closest named reference analogue": 5314,
+    "curated representative recipe analogue": 182,
+    "category reference analogue": 148,
+    "assumed cooked-weight recipe": 31
+  },
+  "remaining_missing": [],
+  "verified_values_overwritten": 0
+}

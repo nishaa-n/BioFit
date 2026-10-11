@@ -1,0 +1,240 @@
+{
+  "dumpling": [
+    "Veg Momos",
+    "Tandoori Momos",
+    "Kurkure Momos",
+    "Momos",
+    "gyoza",
+    "mandu",
+    "mantu",
+    "ashak",
+    "siomay",
+    "batagor",
+    "pittha",
+    "pittha",
+    "lumpia"
+  ],
+  "bread": [
+    "aloo kulcha",
+    "chole kulcha",
+    "matar kulcha",
+    "Thepla",
+    "luchi",
+    "tingmo",
+    "hoppers",
+    "bolani",
+    "Pitha",
+    "Pitha",
+    "pitha"
+  ],
+  "beans, cooked": [
+    "Amritsari chole",
+    "pindi chole",
+    "Punjabi rajma",
+    "Kashmiri rajma",
+    "ghugni",
+    "chana ghugni",
+    "Misal Pav",
+    "chole chawal",
+    "doubles"
+  ],
+  "vegetable curry": [
+    "Pav Bhaji",
+    "Undhiyu",
+    "Eromba",
+    "Bai",
+    "Dalma",
+    "santula",
+    "Khar",
+    "xaak bhaji",
+    "gado-gado",
+    "pecel",
+    "sayur lodeh",
+    "callaloo",
+    "gundruk"
+  ],
+  "fish curry": [
+    "Macher Jhol",
+    "shorshe ilish",
+    "machha besara",
+    "masor tenga",
+    "kare-kare"
+  ],
+  "beef stew": [
+    "kosha mangsho",
+    "rendang",
+    "rawon",
+    "soto Betawi",
+    "shapta",
+    "karahi",
+    "haleem"
+  ],
+  "rice, cooked": [
+    "Pakhala Bhata",
+    "Poha",
+    "Jadoh",
+    "nasi uduk",
+    "nasi Padang",
+    "nasi kuning",
+    "nasi liwet",
+    "com tam",
+    "nasi lemak",
+    "kiribath",
+    "lamprais",
+    "Kabuli pulao",
+    "jolpan"
+  ],
+  "soup": [
+    "Thukpa",
+    "doenjang jjigae",
+    "sundubu jjigae",
+    "samgyetang",
+    "tteokguk",
+    "seolleongtang",
+    "yukgaejang",
+    "soto ayam",
+    "bakso",
+    "sinigang",
+    "thenthuk",
+    "Laksa"
+  ],
+  "noodles, cooked": [
+    "japchae",
+    "naengmyeon",
+    "jjajangmyeon",
+    "jjamppong",
+    "ramyeon",
+    "kalguksu",
+    "mie goreng",
+    "mie ayam",
+    "kwetiau goreng",
+    "bakmi",
+    "char kway teow",
+    "pancit"
+  ],
+  "chicken, cooked": [
+    "yakitori",
+    "dakgalbi",
+    "satay skewers",
+    "satay ayam",
+    "ayam penyet",
+    "ayam goreng",
+    "opor ayam",
+    "sajji"
+  ],
+  "beef, cooked": [
+    "bulgogi",
+    "galbi",
+    "chapli kebab",
+    "seekh kebab",
+    "kebabs"
+  ],
+  "lamb, chop": [
+    "satay kambing"
+  ],
+  "pork, cooked": [
+    "samgyeopsal",
+    "bossam",
+    "jokbal",
+    "lechon"
+  ],
+  "duck, cooked": [
+    "bebek goreng"
+  ],
+  "sushi": [
+    "nigiri",
+    "maki",
+    "temaki",
+    "onigiri",
+    "gimbap"
+  ],
+  "fish, raw": [
+    "sashimi"
+  ],
+  "pancake": [
+    "okonomiyaki",
+    "tamagoyaki",
+    "pajeon",
+    "haemul pajeon",
+    "banh xeo",
+    "martabak telur",
+    "chatamari",
+    "thalipeeth",
+    "malpua",
+    "hotteok"
+  ],
+  "salad": [
+    "som tam",
+    "goi cuon",
+    "pol sambol"
+  ],
+  "sandwich": [
+    "banh mi",
+    "Dabeli"
+  ],
+  "fried": [
+    "takoyaki",
+    "eomuk",
+    "pempek",
+    "kothimbir vadi",
+    "papdi chaat",
+    "raj kachori",
+    "golgappa",
+    "chaat papdi",
+    "bhakarwadi",
+    "singara",
+    "beguni",
+    "telebhaja",
+    "sattu kachori",
+    "Dhuska",
+    "dahi bhalla",
+    "dahi bara aloo dum",
+    "korokke",
+    "jhal muri"
+  ],
+  "potatoes, cooked": [
+    "aloo pitika",
+    "mofongo",
+    "Litti Chokha"
+  ],
+  "tofu, fried": [
+    "tempeh goreng",
+    "tahu goreng"
+  ],
+  "cake": [
+    "Rasgulla",
+    "sandesh",
+    "chhena poda",
+    "poda pitha",
+    "chhena jhili",
+    "thekua",
+    "khaja",
+    "bungeoppang",
+    "yakgwa",
+    "martabak manis",
+    "klepon",
+    "dadar gulung",
+    "lapis legit",
+    "turon",
+    "ube halaya",
+    "bibingka",
+    "puto"
+  ],
+  "rice cake": [
+    "mochi",
+    "songpyeon"
+  ],
+  "cracker": [
+    "senbei"
+  ],
+  "ice cream": [
+    "bingsu",
+    "halo-halo"
+  ],
+  "pudding": [
+    "Mishti Doi",
+    "es cendol",
+    "kolak",
+    "pisang goreng"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "provider": "USDA FoodData Central",
+  "url": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_json_2018-04.zip",
+  "license": "CC0 1.0",
+  "source_records": 7793,
+  "imported_records": 7793,
+  "skipped_incomplete_major_nutrients": [],
+  "default_serving_g": 100,
+  "images": "Not provided by USDA; no photograph claims are made."
+}

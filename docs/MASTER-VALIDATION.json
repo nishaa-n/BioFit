@@ -1,0 +1,24 @@
+{
+  "total_stored_foods": 10896,
+  "total_unique_food_categories": 101,
+  "total_main_foods": 1619,
+  "total_specific_varieties": 10896,
+  "total_aliases": 338,
+  "total_nutrition_records": 8232,
+  "verified_nutrition_records": 7799,
+  "records_awaiting_nutrition": 2664,
+  "legacy_estimated_records": 433,
+  "supplied_named_entries_accounted_for": 3446,
+  "supplied_named_entries": 3446,
+  "repeated_named_entries_linked_to_canonical_records": 522,
+  "preparation_or_product_metadata_groups": 5,
+  "invalid_food_to_variety_relationships": 0,
+  "foreign_key_errors": [],
+  "missing_import_entries": [],
+  "limitations": [
+    "Legacy estimated recipe nutrition is retained from the supplied app; independently quantified recipe provenance is not available for every legacy record.",
+    "Unsourced new foods have null nutrition and unknown dietary classification.",
+    "Preparation/product metadata groups are preserved in the manifest; arbitrary preparation combinations are not generated.",
+    "Cultivar and species aliases require continued expert curation."
+  ]
+}

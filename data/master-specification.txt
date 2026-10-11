@@ -1,0 +1,945 @@
+FINAL MASTER PROMPT — BIOFIT GLOBAL FOOD DATABASE, COMPLETE FOOD VARIETIES, TEXT-ONLY FOOD SELECTION, AND ACCURATE NUTRITION ANALYSIS
+
+1. PROJECT OBJECTIVE
+
+Upgrade my existing BioFit project into a comprehensive global food identification, food selection, nutrition analysis, and meal-building application.
+
+I do not want a small food database containing only a few common foods. I want an extensive, structured food catalogue covering Indian regional foods, international cuisines, vegetarian foods, non-vegetarian foods, fruits, fruit cultivars, rice types, snacks, desserts, beverages, bakery products, meat, poultry, seafood, grains, dairy products, eggs, and all their individual varieties.
+
+IMPORTANT: DO NOT GENERATE, DISPLAY, FETCH, OR USE FOOD IMAGES ANYWHERE IN THE FOOD SELECTION INTERFACE.
+
+The complete food selection process must be text-only.
+
+Do not create image cards, food thumbnails, image previews, image placeholders, image backgrounds, or image-based selection buttons. Do not display an image in either the main-food selector or the variety selector.
+
+The application must use searchable text lists, expandable categories, subcategories, and specific food varieties.
+
+Do not rebuild the entire application unnecessarily. Inspect the existing project and integrate these requirements into its current architecture without breaking existing functionality.
+
+2. MANDATORY FOOD SELECTION STRUCTURE
+
+Implement a hierarchical, searchable food database with the following structure:
+
+Level 1 — Food category
+
+Examples:
+
+* Indian food
+* International food
+* Vegetarian food
+* Non-vegetarian food
+* Fruits
+* Desserts
+* Snacks
+* Beverages
+* Rice and grains
+* Bakery
+* Seafood
+* Dairy and eggs
+* Salads
+* Soups
+
+Level 2 — Main food
+
+Examples:
+
+* Chicken
+* Mutton
+* Beef
+* Pork
+* Fish
+* Prawns
+* Crab
+* Lobster
+* Squid
+* Eggs
+* Paneer
+* Dosa
+* Idli
+* Rice
+* Pizza
+* Burger
+* Pasta
+* Apple
+* Mango
+* Tea
+* Coffee
+* Cake
+* Ice cream
+* Samosa
+
+Level 3 — Specific variety
+
+Examples:
+
+* Chicken → Butter chicken, chicken 65, chicken tikka, chicken chettinad, chicken ghee roast, chicken biryani, chicken shawarma.
+* Fish → Salmon, tuna, rohu, katla, hilsa, pomfret, mackerel, sardine.
+* Dosa → Plain dosa, masala dosa, Mysore masala dosa, neer dosa, rava dosa, benne dosa, pesarattu.
+* Pizza → Margherita, pepperoni, BBQ chicken, paneer tikka, mushroom, quattro formaggi, Detroit-style pizza.
+* Apple → Fuji, Gala, Granny Smith, Honeycrisp, Pink Lady, Ambrosia.
+* Rice → White rice, brown rice, red rice, black rice, basmati, Sona Masoori, Ponni, Seeraga Samba.
+* Tea → Black tea, green tea, oolong tea, matcha, masala chai, Kashmiri kahwa.
+* Cake → Chocolate fudge cake, red velvet cake, Black Forest cake, carrot cake, pineapple cake.
+
+Level 4 — Food preparation or product variant
+
+Where relevant, allow additional variants such as:
+
+* Raw
+* Boiled
+* Steamed
+* Fried
+* Deep-fried
+* Grilled
+* Roasted
+* Baked
+* Tandoori
+* Smoked
+* Stir-fried
+* Pressure-cooked
+* Air-fried
+* Fresh
+* Frozen
+* Dried
+* Canned
+* Unsweetened
+* Sweetened
+* With skin
+* Without skin
+* Boneless
+* Bone-in
+* Homemade
+* Restaurant-prepared
+* Packaged
+
+Only show preparation options that genuinely apply to the selected food. Never combine unrelated food names or preparation styles.
+
+3. TEXT-ONLY USER INTERFACE
+
+Remove food images throughout the food-selection workflow.
+
+The interface must contain:
+
+1. A searchable food-category selector.
+2. A searchable main-food selector.
+3. A searchable variety selector.
+4. An optional preparation selector.
+5. A quantity and unit selector.
+6. A nutrition information section.
+7. An Add Food button.
+8. A selected-food list.
+9. A Build Meal button.
+10. A meal nutrition summary.
+
+Use clean text-based dropdowns, expandable lists, search results, and selectable rows.
+
+Example interaction:
+
+Select category: Non-Vegetarian Foods
+
+Select main food: Chicken
+
+Select variety:
+
+* Butter chicken
+* Chicken 65
+* Chicken chettinad
+* Chicken curry
+* Chicken fry
+* Chicken ghee roast
+* Chicken korma
+* Chicken lollipop
+* Chicken roast
+* Chicken shawarma
+* Chicken tikka
+* Chicken tikka masala
+* Chicken wings
+* Grilled chicken
+* Tandoori chicken
+* And all other chicken varieties in the database.
+
+After choosing a variety, show its nutrition information and allow the user to add it to the meal.
+
+The variety list must be dynamically populated from the selected main food. Do not show dosa varieties when the user selects pizza. Do not show masala dosa under unrelated foods. Do not display all varieties from every category in one unfiltered dropdown.
+
+The interface must not require images to identify, browse, or select foods.
+
+4. COMPLETE MASTER FOOD CATALOGUE
+
+Import and preserve every food and variety named in the complete specification below. The catalogue must include the previously supplied lists of global foods, desserts, snacks, beverages, fruits, rice, vegetarian foods, and non-vegetarian foods.
+
+Do not replace the supplied catalogue with a short sample list. Do not silently discard entries because they appear in multiple categories.
+
+A. Indian regional cuisine
+
+South Indian foods
+
+Dosa: Plain dosa, masala dosa, Mysore masala dosa, Mysore sada dosa, neer dosa, set dosa, benne dosa, Davangere benne dosa, rava dosa, onion rava dosa, paper dosa, ghee roast dosa, podi dosa, onion dosa, tomato dosa, cheese dosa, paneer dosa, egg dosa, chicken dosa, mushroom dosa, spinach dosa, ragi dosa, jowar dosa, millet dosa, pesarattu, adai dosa, kal dosa, uttapam dosa, spring dosa, chocolate dosa, Schezwan dosa, butter dosa, garlic dosa, pav bhaji dosa, pesarapappu dosa.
+
+Idli: Plain idli, mini idli, button idli, thatte idli, rava idli, Kanchipuram idli, Mallige idli, podi idli, sambar idli, stuffed idli, fried idli, masala idli, oats idli, ragi idli, millet idli, vegetable idli.
+
+Vada and bonda: Medu vada, masala vada, paruppu vada, Maddur vada, keerai vada, thayir vada, sambar vada, rasam vada, banana flower vada, cabbage vada, Mysore bonda, medu bonda, punugulu.
+
+Uttapam: Plain uttapam, onion uttapam, tomato uttapam, onion tomato uttapam, vegetable uttapam, cheese uttapam, paneer uttapam, mushroom uttapam, podi uttapam.
+
+Rice dishes: Lemon rice, tamarind rice, coconut rice, tomato rice, curd rice, ghee rice, sesame rice, mango rice, mint rice, coriander rice, curry leaf rice, puliyodarai, puliyodarai rice, pulihora, bisibele bath, vangibath, sambar rice, rasam rice, vegetable bath.
+
+Breakfast foods: Ven pongal, sweet pongal, rava upma, semiya upma, vegetable upma, aval upma, akki rotti, ragi mudde, appam, idiyappam, puttu, paniyaram, kuzhi paniyaram, Mangalore buns, pesarattu upma, rava kichadi, lemon sevai, coconut sevai.
+
+Parotta: Kerala parotta, Malabar parotta, coin parotta, kothu parotta, chilli parotta, egg parotta, chicken kothu parotta, beef kothu parotta, Ceylon parotta, stuffed parotta, Madurai bun parotta.
+
+Snacks: Banana chips, pazham pori, ulli vada, mirchi bajji, ribbon pakoda, murukku, thattai, seedai, adhirasam, kuzhalappam.
+
+Andhra: Gongura pachadi, Andhra chicken fry, gutti vankaya, mirapakaya bajji, pesarattu, pesarattu upma, punugulu.
+
+Kerala: Kadala curry, kappa, Kerala beef fry, fish molee, Malabar biryani, kallappam, pathiri, ari pathiri, nool puttu, mutta roast.
+
+Tamil Nadu: Kari dosa, kozhukattai, pongal, kothu parotta, idiyappam, kal dosa.
+
+Karnataka: Bisi bele bath, jolada rotti, ragi rotti, akki rotti, kori rotti, chow chow bath, Dharwad peda.
+
+North Indian foods
+
+Paratha: Aloo paratha, gobi paratha, paneer paratha, mooli paratha, onion paratha, methi paratha, palak paratha, dal paratha, sattu paratha, lachha paratha, ajwain paratha, cheese paratha, mixed vegetable paratha, egg paratha, chicken paratha.
+
+Roti and flatbread: Chapati, phulka, tandoori roti, rumali roti, missi roti, makki roti, bajra roti, jowar roti, multigrain roti, stuffed roti.
+
+Naan: Plain naan, butter naan, garlic naan, cheese naan, chilli garlic naan, keema naan, paneer naan, Peshawari naan, Kashmiri naan, whole wheat naan.
+
+Kulcha: Amritsari kulcha, aloo kulcha, paneer kulcha, onion kulcha, cheese kulcha, masala kulcha, plain kulcha.
+
+Puri and related foods: Plain puri, bedmi puri, bhatura, palak puri, masala puri, stuffed puri, hing puri.
+
+Chole: Amritsari chole, pindi chole, chana masala, chole kulcha, chole bhature, chole chawal.
+
+Dal: Dal makhani, dal tadka, dal fry, dal panchmel, dal bukhara, yellow dal, black dal, moong dal, masoor dal, chana dal.
+
+Rajma: Rajma masala, Punjabi rajma, Kashmiri rajma, rajma chawal.
+
+Paneer: Paneer butter masala, shahi paneer, kadai paneer, palak paneer, matar paneer, paneer tikka, paneer lababdar, paneer do pyaza, paneer bhurji, achari paneer, malai paneer, paneer pasanda, paneer korma, paneer jalfrezi, paneer kolhapuri, paneer 65, chilli paneer, paneer Manchurian, paneer pakora, paneer cutlet, paneer sandwich, paneer burger, paneer wrap, paneer dosa, paneer paratha, paneer biryani, paneer pulao, paneer pizza, paneer momos, grilled paneer, paneer steak.
+
+Potato dishes: Dum aloo, Kashmiri dum aloo, jeera aloo, aloo gobi, aloo matar, aloo palak, aloo baingan, bharwa aloo, aloo tikki, aloo chaat, batata vada.
+
+Vegetable dishes: Bhindi masala, baingan bharta, malai kofta, navratan korma, sarson ka saag, kadhi pakora, methi malai matar, gatte ki sabzi, lauki kofta, vegetable jalfrezi, vegetable korma, vegetable kadai, mix veg curry, veg Kolhapuri, veg handi, veg Chettinad, avial, poriyal, thoran, kootu, olan, erissery, undhiyu, dal dhokli, shukto, aloo posto.
+
+Chicken: Butter chicken, tandoori chicken, chicken tikka, chicken tikka masala, kadai chicken, Punjabi chicken curry, chicken lababdar, chicken changezi, achari chicken, chicken do pyaza, murgh malai tikka.
+
+Mutton and goat: Rogan josh, bhuna gosht, mutton korma, nihari, mutton keema, keema matar, mutton seekh kebab, mutton chaap, paya.
+
+Street food: Samosa, kachori, aloo tikki, dahi bhalla, papdi chaat, raj kachori, golgappa, pani puri, bread pakora, paneer pakora, onion pakora, matar kulcha, ram ladoo, chaat papdi, pav bhaji, vada pav, misal pav, dabeli, kothimbir vadi, sabudana vada, thalipeeth, bhakarwadi.
+
+East Indian foods
+
+Bengali: Macher jhol, shorshe ilish, chingri malai curry, kosha mangsho, aloo posto, shukto, luchi, ghugni, cholar dal, mishti doi, sandesh, rasgulla, singara, beguni, alur chop, mochar chop, jhal muri, telebhaja.
+
+Odisha: Dalma, pakhala bhata, chhena poda, dahi bara aloo dum, santula, machha besara, poda pitha, chhena jhili.
+
+Assam: Khar, masor tenga, aloo pitika, xaak bhaji, duck curry, pitha, jolpan.
+
+Bihar: Litti chokha, sattu paratha, thekua, dal pitha, chana ghugni, khaja, malpua, sattu kachori.
+
+Jharkhand: Dhuska, chilka roti, rugra curry, bamboo shoot dishes, pittha.
+
+B. Global cuisines
+
+Include the following cuisines as independent searchable categories, with the supplied dishes and their variants preserved.
+
+Chinese: Hakka noodles, chow mein, lo mein, Singapore noodles, garlic noodles, chilli noodles, vegetable noodles, chicken noodles, egg noodles, seafood noodles, Dan Dan noodles, hand-pulled noodles, rice noodles, vegetable fried rice, egg fried rice, chicken fried rice, shrimp fried rice, garlic fried rice, chilli fried rice, mixed fried rice, Yangzhou fried rice, pineapple fried rice, vegetable Manchurian, gobi Manchurian, mushroom Manchurian, paneer Manchurian, chicken Manchurian, dry Manchurian, gravy Manchurian, Kung Pao chicken, sweet and sour chicken, orange chicken, sesame chicken, chilli chicken, garlic chicken, Szechuan chicken, lemon chicken, General Tso’s chicken, spring rolls, wontons, dumplings, potstickers, crab rangoon, scallion pancakes, steamed buns, har gow, siu mai, xiao long bao, char siu bao, cheung fun, hot and sour soup, wonton soup, egg drop soup, sweet corn soup, clear soup, chicken noodle soup, mapo tofu, crispy tofu, garlic tofu, chilli tofu, braised tofu, Peking duck, Mongolian beef, beef with broccoli, twice-cooked pork, Chinese hot pot, Chinese eggplant, steamed fish, black bean fish.
+
+Italian: Spaghetti, penne, fusilli, farfalle, rigatoni, macaroni, linguine, fettuccine, tagliatelle, pappardelle, ravioli, tortellini, lasagna, cannelloni, gnocchi, orecchiette, orzo, spaghetti Bolognese, carbonara, penne arrabbiata, Alfredo pasta, pesto pasta, aglio e olio, lasagna Bolognese, four-cheese pasta, mushroom pasta, seafood pasta, pink sauce pasta, mac and cheese, Margherita pizza, Marinara pizza, pepperoni pizza, quattro formaggi, quattro stagioni, capricciosa, Diavola, prosciutto and mushroom pizza, seafood pizza, vegetarian pizza, chicken pizza, BBQ chicken pizza, paneer pizza, Neapolitan pizza, New York pizza, Chicago deep-dish pizza, Detroit pizza, Sicilian pizza, calzone, focaccia, ciabatta, grissini, garlic bread, bruschetta, pane Toscano, mushroom risotto, seafood risotto, saffron risotto, arancini, tomato risotto, eggplant parmigiana, polenta, gnocchi pesto, osso buco, minestrone, ricotta ravioli, chicken parmigiana, tiramisu, panna cotta, cannoli, gelato, semifreddo, sfogliatelle, biscotti, zeppole.
+
+Japanese: Sushi, nigiri, maki, temaki, sashimi, ramen, udon, soba, tempura, teriyaki, katsu curry, onigiri, takoyaki, okonomiyaki, mochi, gyoza, senbei, korokke, yakitori, Koshihikari rice, sushi rice, Japanese curry, tamagoyaki, miso soup, matcha desserts.
+
+Korean: Bibimbap, dolsot bibimbap, kimchi fried rice, gimbap, tuna gimbap, japchae, naengmyeon, jjajangmyeon, jjamppong, ramyeon, kalguksu, Korean fried chicken, yangnyeom chicken, soy garlic chicken, dakgalbi, buldak chicken, bulgogi, galbi, samgyeopsal, bossam, jokbal, spicy pork bulgogi, kimchi jjigae, doenjang jjigae, sundubu jjigae, samgyetang, tteokguk, seolleongtang, yukgaejang, tteokbokki, mandu, hotteok, bungeoppang, Korean corn dogs, eomuk, pajeon, haemul pajeon, bingsu, yakgwa, songpyeon, Korean egg bread.
+
+Thai: Pad Thai, pad see ew, green curry, red curry, massaman curry, tom yum, tom kha, som tam, mango sticky rice, Thai basil rice, Thai pineapple fried rice, Thai fish cakes, satay skewers.
+
+Vietnamese: Pho, banh mi, bun cha, goi cuon, banh xeo, bun bo Hue, com tam, Vietnamese iced coffee, banh bao.
+
+Indonesian: Nasi goreng, nasi uduk, nasi Padang, nasi kuning, nasi liwet, mie goreng, mie ayam, kwetiau goreng, bakmi, rendang, satay ayam, satay kambing, ayam penyet, ayam goreng, bebek goreng, opor ayam, rawon, gado-gado, pecel, tempeh goreng, tahu goreng, sayur lodeh, soto ayam, bakso, soto Betawi, martabak telur, martabak manis, lumpia, pisang goreng, pempek, batagor, siomay, es cendol, klepon, kolak, dadar gulung, lapis legit.
+
+Malaysian and Singaporean: Laksa, nasi lemak, char kway teow, Hainanese chicken rice, kaya toast, roti canai.
+
+Middle Eastern: Hummus, falafel, shawarma, kebab, kofta, manakish, tabbouleh, fattoush, mujaddara, mandi, kabsa, stuffed grape leaves, dolma, baba ganoush, tahini.
+
+Turkish: Doner kebab, Iskender kebab, lahmacun, pide, menemen, manti, borek, baklava, kunefe, sutlac, revani, lokma, kazandibi, ashure.
+
+Greek: Moussaka, souvlaki, gyros, spanakopita, dolmades, Greek salad, tzatziki, loukoumades.
+
+French: Croque monsieur, ratatouille, quiche Lorraine, coq au vin, beef bourguignon, French onion soup, crepes, eclairs, macarons, madeleines, clafoutis, tarte Tatin, Paris-Brest.
+
+Spanish: Paella, tapas, patatas bravas, tortilla espanola, gazpacho, churros, croquetas.
+
+Brazilian: Feijoada, churrasco, picanha, carne de sol, galinhada, escondidinho, pão de queijo, coxinha, pastel, acaraje, empada, kibe, tapioca crepes, Brazilian rice, farofa, tutu de feijao, pirao, Brazilian potato salad, moqueca, shrimp bobo, fish stew, brigadeiro, beijinho, quindim, pudim, acai bowl, cocada, pacoca, bolo de rolo.
+
+Mexican: Bean burrito, beef burrito, chicken burrito, steak burrito, carnitas burrito, barbacoa burrito, fish burrito, shrimp burrito, breakfast burrito, vegetarian burrito, California burrito, wet burrito, smothered burrito, beef taco, ground beef taco, carne asada taco, chicken taco, grilled chicken taco, fish taco, shrimp taco, carnitas taco, al pastor taco, barbacoa taco, birria taco, chorizo taco, vegetarian taco, black bean taco, mushroom taco, tofu taco, breakfast taco, egg taco, crispy taco, soft-shell taco, street taco, Baja fish taco, Korean fusion taco, paneer taco, cheese quesadilla, chicken quesadilla, beef quesadilla, mushroom quesadilla, spinach quesadilla, bean quesadilla, shrimp quesadilla, enchiladas, nachos, tostadas, tamales, chilaquiles, huevos rancheros, fajitas, chimichangas, flautas, elote, esquites, pozole, guacamole, pico de gallo, Mexican rice.
+
+African: Jollof rice, injera, doro wat, fufu, egusi soup, suya, bunny chow, bobotie, malva pudding, koeksisters, chin chin, puff-puff, mandazi.
+
+Caribbean: Jerk chicken, rice and peas, oxtail stew, roti, doubles, callaloo, mofongo.
+
+British: Fish and chips, shepherd’s pie, bangers and mash, Sunday roast, Yorkshire pudding, Cornish pasty, sticky toffee pudding, trifle, bread and butter pudding, treacle tart.
+
+Filipino: Adobo, sinigang, pancit, lumpia, lechon, kare-kare, halo-halo, leche flan, turon, ube halaya, bibingka, puto.
+
+Tibetan and Himalayan: Momos, thukpa, thenthuk, tingmo, shapta, butter tea, dal bhat, sel roti, chatamari, gundruk.
+
+Pakistani: Nihari, haleem, chapli kebab, seekh kebab, karahi, paya, sajji.
+
+Sri Lankan: Kottu roti, hoppers, string hoppers, kiribath, lamprais, pol sambol.
+
+Afghan: Kabuli pulao, mantu, bolani, ashak, kebabs.
+
+C. Non-vegetarian master catalogue
+
+Every animal protein must have its own main-food record, individual cuts or species where applicable, and distinct preparations.
+
+Chicken
+
+Whole roasted chicken, grilled chicken, tandoori chicken, butter chicken, chicken tikka, chicken tikka masala, chicken 65, chilli chicken, pepper chicken, chicken curry, chicken korma, chicken Chettinad, chicken sukka, chicken ghee roast, chicken vindaloo, chicken do pyaza, chicken saagwala, chicken malai tikka, Afghani chicken, chicken lollipop, chicken wings, buffalo-style chicken wings, fried chicken, Korean fried chicken, popcorn chicken, chicken nuggets, chicken kebab, seekh chicken kebab, chicken shish kebab, chicken shawarma, chicken doner, chicken sandwich, chicken burger, chicken wrap, chicken quesadilla, chicken tacos, chicken pizza, chicken pasta, chicken noodles, chicken fried rice, chicken biryani, Hyderabadi chicken biryani, Kolkata chicken biryani, Ambur chicken biryani, Dindigul chicken biryani, chicken pulao, chicken momos, chicken dumplings, chicken soup, chicken stew, chicken roast, chicken schnitzel, chicken parmesan, chicken teriyaki, chicken satay, chicken adobo, chicken rendang, chicken Manchurian, chicken pakora, chicken cutlet, chicken popcorn bites.
+
+Also support chicken breast, thigh, drumstick, wings, tenderloin, whole bird, skin-on, skinless, bone-in, boneless, ground chicken, liver, gizzard, and other commonly consumed chicken parts.
+
+Mutton, goat and lamb
+
+Mutton curry, mutton masala, mutton korma, mutton rogan josh, mutton vindaloo, mutton saagwala, mutton do pyaza, mutton bhuna, mutton keema, keema matar, mutton sukka, mutton ghee roast, mutton pepper fry, mutton chukka, mutton kola urundai, mutton fry, mutton chops, grilled mutton chops, mutton seekh kebab, shami kebab, galouti kebab, kakori kebab, mutton boti kebab, mutton shish kebab, mutton tikka, mutton nihari, mutton paya, mutton haleem, mutton korma biryani, mutton biryani, Hyderabadi mutton biryani, Kolkata mutton biryani, Ambur mutton biryani, mutton pulao, mutton mandi, mutton shawarma, mutton kofta curry, mutton meatballs, mutton stew, mutton roast, mutton ribs, lamb curry, lamb chops, lamb shank, lamb kebab, lamb roast, lamb tagine, lamb kofta, lamb gyro, lamb burger, goat curry, goat pepper fry, goat biryani, goat stew.
+
+Support distinct lamb, goat and sheep classifications instead of assuming that these are identical ingredients.
+
+Beef and buffalo
+
+Beef steak, grilled beef, beef roast, beef curry, beef pepper fry, Kerala beef fry, beef ularthiyathu, beef vindaloo, beef rendang, beef stew, beef brisket, beef ribs, beef burger, beef meatballs, beef kebab, beef kofta, beef shawarma, beef tacos, beef burrito, beef quesadilla, beef enchiladas, beef lasagna, beef pasta, beef noodles, beef fried rice, beef dumplings, beef bulgogi, beef teriyaki, beef stroganoff, beef chili, corned beef, roast beef sandwich, buffalo meat curry, buffalo steak, buffalo kebab.
+
+Include separately identifiable beef cuts and minced beef when nutrition data supports them.
+
+Pork
+
+Pork curry, pork vindaloo, pork pepper fry, pork roast, pork ribs, pulled pork, pork belly, pork chops, pork tenderloin, pork sausages, bacon, ham, pork kebab, pork meatballs, pork dumplings, pork momos, pork noodles, pork fried rice, pork ramen, pork bao, pork tacos, pork burrito, pork burger, pork schnitzel, char siu pork, sweet and sour pork, Korean spicy pork, tonkatsu, lechon, sisig, pork adobo.
+
+Fish
+
+Grilled fish, fried fish, steamed fish, baked fish, fish curry, fish fry, fish masala, fish tikka, fish tandoori, fish pakora, fish cutlet, fish fingers, fish and chips, fish biryani, fish pulao, fish molee, Kerala fish curry, Goan fish curry, Bengali fish curry, Mangalorean fish curry, Assamese fish tenga, fish Amritsari, fish koliwada, fish recheado, fish pollichathu, fish moilee, fish head curry, fish stew, fish soup, fish kebab, fish burger, fish sandwich, fish tacos, fish ceviche, fish pie, fish cakes, fish balls, fish roe, smoked fish, pickled fish.
+
+Individual fish species: Salmon, tuna, sardine, mackerel, rohu, katla, hilsa, pomfret, seer fish or kingfish, Indian anchovy, tilapia, catfish, basa, cod, haddock, trout, snapper, sea bass, grouper, barramundi, carp, herring, pollock, halibut, sole, ribbonfish, eel, and legally consumed shark species.
+
+Prawns and shrimp
+
+Prawn curry, prawn masala, prawn fry, prawn roast, prawn pepper fry, prawn ghee roast, prawn sukka, prawn koliwada, prawn balchao, prawn recheado, prawn malai curry, prawn moilee, prawn coconut curry, prawn biryani, prawn pulao, prawn fried rice, prawn noodles, chilli prawns, garlic butter prawns, grilled prawns, tandoori prawns, prawn tempura, crispy fried shrimp, coconut shrimp, prawn cocktail, prawn salad, prawn pasta, prawn pizza, prawn tacos, prawn dumplings, prawn momos, prawn wontons, prawn laksa, shrimp scampi, shrimp gumbo, shrimp etouffee, shrimp ceviche.
+
+Crab
+
+Crab curry, crab masala, crab pepper fry, crab roast, crab sukka, crab ghee roast, crab Chettinad, crab coconut curry, crab butter masala, chilli crab, Singapore chilli crab, black pepper crab, garlic butter crab, steamed crab, boiled crab, grilled crab, baked crab, crab cakes, crab soup, crab bisque, crab salad, crab fried rice, crab noodles, crab pasta, crab ravioli, crab sushi, crab rolls, soft-shell crab tempura, stuffed crab, crab claws.
+
+Lobster and crustaceans
+
+Grilled lobster, lobster thermidor, lobster bisque, lobster curry, lobster masala, garlic butter lobster, steamed lobster, lobster rolls, lobster pasta, lobster risotto, crayfish curry, crayfish boil, crayfish etouffee, crawfish pie, grilled langoustine, langoustine pasta, krill dishes where commonly consumed.
+
+Squid, octopus and molluscs
+
+Fried calamari, grilled squid, chilli squid, squid pepper fry, squid roast, squid curry, squid masala, stuffed squid, salt-and-pepper squid, squid ink pasta, squid rings, squid stir-fry, octopus salad, grilled octopus, octopus tentacles, takoyaki, octopus sashimi, octopus stew, baby octopus fry, pulpo a la gallega, mussel curry, steamed mussels, garlic butter mussels, mussels marinara, baked mussels, oyster fry, grilled oysters, oysters Rockefeller, raw oysters, clam curry, clam fry, clam chowder, steamed clams, garlic clams, clam pasta, scallop fry, seared scallops, scallop gratin, abalone dishes, cockle curry, cockle stir-fry, sea snail dishes, whelk dishes.
+
+Duck, turkey and other poultry
+
+Roast duck, Peking duck, duck curry, duck roast, duck confit, duck breast, duck biryani, duck fried rice, smoked duck, duck a l’orange, roast turkey, turkey breast, turkey burger, turkey sandwich, turkey meatballs, turkey curry, turkey kebab, turkey roast, quail fry, quail roast, grilled quail, quail curry, goose roast, goose curry, pigeon roast, squab dishes.
+
+Eggs
+
+Boiled egg, soft-boiled egg, hard-boiled egg, fried egg, sunny-side-up egg, over-easy egg, scrambled eggs, omelette, masala omelette, cheese omelette, mushroom omelette, egg bhurji, egg curry, egg roast, egg masala, egg pepper fry, egg dosa, egg appam, egg paratha, egg biryani, egg fried rice, egg noodles, egg sandwich, egg burger, Scotch egg, devilled eggs, shakshuka, Eggs Benedict, frittata, quiche, tamagoyaki, century egg, salted duck egg, egg salad, egg drop soup.
+
+Other meats
+
+Rabbit stew, rabbit roast, venison steak, venison curry, venison stew, venison sausages, bison steak, bison burger, elk roast, wild boar curry, wild boar roast, frog legs, escargot, alligator meat, crocodile curry, kangaroo steak, emu steak, reindeer stew, camel meat curry, camel kebab, yak meat stew, yak meat momo.
+
+Treat these as optional regional catalogue entries. Record species and applicable legal or dietary metadata accurately.
+
+D. Vegetarian and plant-based foods
+
+Include all the vegetarian dishes named in the regional cuisine sections and the following additional groups.
+
+Vegetables and preparations: Aloo gobi, aloo matar, aloo palak, dum aloo, jeera aloo, aloo baingan, baingan bharta, bharwa baingan, bhindi masala, bhindi fry, cabbage poriyal, cabbage curry, cauliflower roast, gobi Manchurian, gobi 65, mushroom masala, mushroom pepper fry, mushroom ghee roast, mushroom tikka, mushroom stroganoff, paneer capsicum, vegetable jalfrezi, vegetable korma, vegetable kadai, navratan korma, mix veg curry, veg Kolhapuri, veg handi, veg Chettinad, avial, poriyal, thoran, kootu, olan, erissery, undhiyu, gatte ki sabzi, dal dhokli, sarson ka saag, baingan chokha, shukto, aloo posto, vegetable stew, ratatouille, grilled vegetables, roasted vegetables, stuffed peppers, vegetable stir-fry, vegetable gratin, vegetable casserole, eggplant parmesan, vegetable tempura.
+
+Potato varieties and dishes: French fries, masala fries, curly fries, waffle fries, potato wedges, potato chips, masala chips, aloo tikki, aloo chaat, aloo paratha, aloo puri, batata vada, dum aloo, hash browns, mashed potatoes, baked potatoes, potato gratin, potato salad, potato croquettes, potato pancakes, potato skins, jacket potatoes, Hasselback potatoes.
+
+Lentils, beans and pulses: Dal tadka, dal fry, dal makhani, dal palak, dal panchmel, panchratna dal, Gujarati dal, Maharashtrian amti, sambar, rasam, paruppu, kootu, chana masala, pindi chole, chole bhature, kala chana curry, white chana curry, rajma masala, rajma chawal, lobia curry, black-eyed pea curry, green moong dal, yellow moong dal, whole masoor dal, red lentil curry, horse gram curry, sprouted moong salad, bean chili, baked beans, refried beans, hummus, falafel, mujadara, lentil soup, lentil shepherd’s pie, chickpea salad, chickpea stew, edamame, ful medames.
+
+Bread and flatbread: Chapati, phulka, tandoori roti, butter roti, missi roti, bajra roti, jowar roti, ragi roti, makki di roti, rumali roti, naan, butter naan, garlic naan, cheese naan, Peshawari naan, kulcha, Amritsari kulcha, aloo paratha, paneer paratha, gobi paratha, mooli paratha, methi paratha, lachha paratha, Kerala parotta, Malabar parotta, appam, bhatura, puri, luchi, thepla, khakhra, focaccia, ciabatta, baguette, sourdough bread, pita bread, lavash, tortilla, arepa, injera, roti canai, piadina.
+
+Vegetarian snacks: Samosa, onion samosa, kachori, pani puri, golgappa, dahi puri, sev puri, bhel puri, aloo chaat, papdi chaat, dahi bhalla, aloo tikki chaat, pav bhaji, vada pav, misal pav, dabeli, khaman dhokla, khandvi, fafda, patra, handvo, pakora, onion bhaji, vegetable cutlet, vegetable spring rolls, vegetable momos, fried momos, tandoori momos, vegetable Manchurian, chilli potato, honey chilli potato, corn cheese balls, hara bhara kebab, veg seekh kebab, paneer pakora, cheese balls, bruschetta, nachos, guacamole, vegetable quesadilla, falafel wrap, veg tacos, vegetable dumplings, edamame, Korean vegetable pancakes.
+
+Vegetarian noodles and pasta: Vegetable noodles, Hakka noodles, Schezwan noodles, Singapore vegetarian noodles, tofu pad Thai, vegetable ramen, vegetable udon, soba noodles, vegetarian japchae, vegetarian chow mein, vegetable spaghetti, arrabbiata pasta, Alfredo pasta, pesto pasta, mac and cheese, mushroom pasta, spinach pasta, vegetable lasagna, vegetarian ravioli, vegetarian tortellini, gnocchi, vegetable pad see ew, vegetable laksa, vegetable vermicelli, rice noodles with vegetables.
+
+Vegetarian pizza, burgers and sandwiches: Margherita pizza, Marinara pizza, four-cheese pizza, mushroom pizza, paneer pizza, farmhouse pizza, veggie supreme pizza, corn pizza, spinach and feta pizza, pesto pizza, vegan pizza, deep-dish vegetarian pizza, veg burger, aloo tikki burger, paneer burger, mushroom burger, bean burger, plant-based burger, falafel burger, grilled vegetable sandwich, cheese sandwich, paneer sandwich, cucumber sandwich, tomato cheese sandwich, meat-free club sandwich, Caprese sandwich, veg sub, avocado toast, grilled cheese sandwich, vegetable quesadilla, burrito bowl, vegetable burrito, vegetarian enchiladas, vegetable tacos, vegetable wrap.
+
+Soy and plant-based proteins: Tofu stir-fry, tofu curry, tofu tikka, tofu scramble, crispy tofu, meat-free mapo tofu, teriyaki tofu, tofu satay, tempeh stir-fry, tempeh curry, seitan roast, seitan kebab, soy chunks curry, soy keema, soy chaap, malai soya chaap, Afghani soya chaap, soya tikka, textured vegetable protein curry, plant-based nuggets, plant-based sausages, plant-based meatballs, plant-based chicken alternatives.
+
+Salads and bowls: Greek salad, Caesar salad without meat, garden salad, Mediterranean salad, chickpea salad, kidney bean salad, quinoa salad, pasta salad, potato salad, coleslaw, Caprese salad, watermelon feta salad, avocado salad, sprouts salad, fruit salad, Buddha bowl, tofu bowl, falafel bowl, vegetable grain bowl, Mexican bean bowl, tofu poke-style bowl.
+
+Vegetarian soups: Tomato soup, sweet corn soup, vegetable soup, mushroom soup, spinach soup, pumpkin soup, lentil soup, minestrone, vegetarian French onion soup, miso soup, hot and sour vegetable soup, Manchow soup, vegetable clear soup, broccoli soup, pea soup, gazpacho, butternut squash soup, vegetable ramen broth.
+
+Dairy, breakfast and vegetarian foods: Plain yogurt, Greek yogurt, curd, buttermilk, lassi, mango lassi, chaas, paneer, ricotta, mozzarella, cheddar, feta, Parmesan, Brie, Gouda, cottage cheese, oatmeal, porridge, granola, muesli, pancakes, egg-free French toast, vegetarian crepes, avocado toast, peanut butter toast, overnight oats, chia pudding, smoothie bowls.
+
+Condiments, legumes, nuts and seeds: Ketchup, mayonnaise, mustard, chutneys, salsa, pesto, hummus, tahini, soy sauce, hot sauce, Indian achar, kimchi made without fish sauce, sauerkraut, pickled cucumber, olives, fermented vegetables, chickpeas, kidney beans, black beans, lentils, mung beans, black-eyed peas, pigeon peas, soybeans, almonds, cashews, pistachios, walnuts, peanuts, hazelnuts, pecans, macadamia nuts, Brazil nuts, pine nuts, chia seeds, flaxseeds, pumpkin seeds, sunflower seeds, sesame seeds, hemp seeds, roasted chickpeas, roasted soybeans, peanut butter, almond butter.
+
+Other vegetarian dishes: Baba ganoush, tzatziki, guacamole, vegetable pickles, idli podi, coconut chutney, tomato chutney, mint chutney, coriander chutney, peanut chutney, garlic chutney, mango pickle, lime pickle, vegetable achar, fermented dosa batter, fermented rice dishes, vegetarian sushi, vegetable spring rolls, stuffed grape leaves, dolma, spanakopita, vegetarian moussaka, vegetable tagine, ratatouille, vegetarian dumplings, vegetable bao, vegetable bibimbap, vegetarian hot pot.
+
+E. Fruits and fruit cultivars
+
+Store each fruit cultivar as an individual searchable variety linked to its parent fruit. Do not treat a cultivar as a prepared dish.
+
+Apples: Fuji, Gala, Granny Smith, Red Delicious, Golden Delicious, Honeycrisp, Pink Lady, Ambrosia, McIntosh, Braeburn, Jazz, Envy, Jonagold, Cortland, Empire, Cripps Red, Kanzi, Cosmic Crisp, Arkansas Black, Rome Beauty.
+
+Bananas and plantains: Cavendish, Robusta, Nendran, red banana, Elaichi banana, Rasthali, Poovan, Monthan, Yelakki, Lady Finger, Blue Java, Gros Michel, Burro banana, Manzano banana, plantain, cooking banana, baby banana.
+
+Mangoes: Alphonso, Kesar, Banganapalli, Dasheri, Langra, Chausa, Totapuri, Neelam, Himsagar, Amrapali, Mallika, Malgova, Imam Pasand, Pairi, Sindhura, Suvarnarekha, Ratna, Raspuri, Kent, Keitt, Tommy Atkins, Ataulfo, Francis, Palmer, Nam Dok Mai, Carabao, Osteen, Kensington Pride.
+
+Oranges and mandarins: Valencia, Navel, blood orange, Cara Cara, Seville orange, mandarin, Clementine, tangerine, Satsuma, Mineola, Tangelo, Dekopon, Murcott, bergamot orange, Calamondin.
+
+Grapes: Thompson Seedless, Flame Seedless, Crimson Seedless, Cotton Candy, Moon Drops, Concord, Muscat, Kyoho, Autumn Crisp, Red Globe, Black Corinth, Shine Muscat, green grapes, red grapes, black grapes.
+
+Watermelon and melons: Crimson Sweet, Sugar Baby, Charleston Gray, Jubilee, Yellow Crimson, Orangeglo, Moon and Stars, seedless watermelon, mini watermelon, cantaloupe, Galia, Charentais, Hami melon, honeydew, Persian melon, Korean melon, Santa Claus melon, Canary melon.
+
+Strawberries and berries: Garden strawberry, alpine strawberry, wild strawberry, white strawberry, pineberry, highbush blueberry, lowbush blueberry, wild blueberry, rabbiteye blueberry, raspberry, black raspberry, blackberry, boysenberry, loganberry, tayberry, marionberry, cloudberry, lingonberry, cranberry, bilberry, gooseberry, red currant, black currant, white currant, mulberry, elderberry, sea buckthorn.
+
+Citrus: Lemon, lime, sweet lime, grapefruit, pomelo, yuzu, finger lime, kaffir lime, calamansi, kumquat, Buddha’s hand, citron, sudachi, kabosu, ugli fruit, tangelo.
+
+Stone fruits: Yellow peach, white peach, donut peach, clingstone peach, freestone peach, red plum, black plum, yellow plum, greengage, Damson plum, Japanese plum, apricot, nectarine, cherry, sour cherry, sweet cherry, Rainier cherry, Bing cherry, fresh olive.
+
+Tropical fruits: Papaya, pineapple, jackfruit, durian, rambutan, lychee, longan, mangosteen, dragon fruit, passion fruit, guava, star fruit, sapodilla, custard apple, sugar apple, soursop, breadfruit, tamarillo, feijoa, jabuticaba, acai berry, cupuacu, langsat, salak, cempedak, canistel, mamey sapote, white sapote, miracle fruit.
+
+Pears: Bartlett, Williams, Anjou, Red Anjou, Bosc, Comice, Concorde, Asian pear, Nashi pear, Forelle, Seckel, Packham’s Triumph.
+
+Figs: Black Mission, Brown Turkey, Kadota, Calimyrna, Adriatic, Tiger fig, Smyrna fig.
+
+Dates: Medjool, Deglet Noor, Ajwa, Safawi, Mabroom, Barhi, Khalas, Zahidi, Sukkari, Khudri.
+
+Avocados: Hass, Fuerte, Reed, Pinkerton, Bacon, Zutano, Lamb Hass, Gwen, Choquette, Lula, Shepard.
+
+Pomegranates: Wonderful, Bhagwa, Ganesh, Arakta, Mridula, Ruby, Kandhari, Dholka, Mollar de Elche.
+
+Guavas: Allahabad Safeda, Lucknow 49, Lalit, Shweta, Arka Amulya, Thai guava, pink guava, white guava, strawberry guava, lemon guava.
+
+Kiwi: Hayward green kiwi, golden kiwi, red kiwi, baby kiwi.
+
+Pineapple: Smooth Cayenne, MD-2, Queen, Red Spanish, Sugarloaf.
+
+Jackfruit forms: Ripe sweet jackfruit, firm jackfruit, soft-fleshed jackfruit, honey jackfruit, seedless jackfruit.
+
+Coconut: Tender coconut, mature coconut, jelly coconut, king coconut.
+
+Custard apple family: Sitaphal, cherimoya, atemoya, soursop, sugar apple.
+
+Other fruits: Indian jujube or ber, wood apple, bael, jamun, amla, kokum, phalsa, karonda, tamarind, persimmon, loquat, quince, prickly pear, pawpaw, breadfruit.
+
+Dried fruits: Raisins, sultanas, currants, dried apricots, dried figs, dried dates, prunes, dried cranberries, dried blueberries, dried strawberries, dried mango, dried pineapple, dried banana, dried apple, dried kiwi, dried papaya, dried jackfruit, dried mulberries.
+
+Fruit forms: Fresh whole fruit, peeled fruit, cut fruit, frozen fruit, dried fruit, canned fruit in juice, canned fruit in syrup, fruit puree, unsweetened fruit pulp, sweetened fruit pulp, fruit salad, fruit juice, fruit smoothie.
+
+Do not assign identical nutritional values to fresh, dried, canned, or sweetened versions of the same fruit.
+
+F. Rice types, cultivars and dishes
+
+Rice by colour and processing
+
+White rice, regular white rice, polished white rice, unpolished white rice, short-grain white rice, medium-grain white rice, long-grain white rice, long-grain brown rice, short-grain brown rice, medium-grain brown rice, organic brown rice, sprouted brown rice, Kerala matta red rice, red cargo rice, Bhutanese red rice, Thai red rice, Himalayan red rice, red rice with bran, forbidden black rice, Indonesian black rice, Thai black sticky rice, Chinese black rice, purple-black rice, purple sticky rice, purple whole-grain rice, golden-hued rice, white parboiled rice, brown parboiled rice, long-grain parboiled rice, converted rice, white broken rice, brown broken rice, red broken rice, rice grits.
+
+Indian rice cultivars
+
+Traditional basmati, Pusa Basmati 1121, Pusa Basmati 1509, Pusa Basmati 1401, Pusa Basmati 1718, Taraori basmati, Dehraduni basmati, white Sona Masoori, brown Sona Masoori, organic Sona Masoori, white Ponni, raw Ponni, boiled Ponni, premium Ponni, Kerala red matta, Kerala brown matta, Palakkadan matta, Wayanadan Jeerakasala, aromatic Jeerakasala, Malabar Kaima, aromatic Kaima, white Gobindobhog, aromatic Gobindobhog, Assamese Joha, Kola Joha, Keteki Joha, traditional Seeraga Samba, aromatic Seeraga Samba, Ambemohar, Indrayani, Kolam, HMT, PR-11, PR-14, Swarna, IR64, Kalanamak, Chak Hao, Navara rice, Njavara rice, Tulaipanji, Katarni rice, Dubraj rice, Chinnor rice.
+
+International rice cultivars
+
+Koshihikari, Sasanishiki, Akitakomachi, Hitomebore, Calrose, Japonica rice, Chinese long-grain rice, Chinese black rice, Wuchang rice, Chinese sticky rice, Thai jasmine rice, Thai Hom Mali, Thai red cargo rice, Thai black sticky rice, Vietnamese fragrant rice, ST25 rice, Vietnamese glutinous rice, Arborio, Carnaroli, Vialone Nano, Baldo, Bomba rice, Calasparra rice, Valencia rice, Carolina Gold, Arkansas long-grain rice, California medium-grain rice, American wild rice, Egyptian rice, Pakistani basmati, Iranian rice, Afghan rice, Korean short-grain rice, Indonesian sticky rice, Philippine Dinorado rice.
+
+Grain shapes and classifications
+
+Long-grain, medium-grain, short-grain, sticky rice, glutinous rice, aromatic rice, parboiled rice, whole-grain rice, broken rice.
+
+Wild rice must be separately classified because it is the seed of an aquatic grass rather than true rice.
+
+Rice dishes
+
+Steamed white rice, boiled white rice, brown rice, red rice, black rice, parboiled rice, sticky rice, vegetable fried rice, egg fried rice, chicken fried rice, prawn fried rice, shrimp fried rice, garlic fried rice, Schezwan fried rice, Thai pineapple fried rice, kimchi fried rice, nasi goreng, vegetable pulao, peas pulao, Kashmiri pulao, paneer pulao, mushroom pulao, chicken pulao, mutton pulao, Yakhni pulao, chicken dum biryani, mutton biryani, vegetable biryani, paneer biryani, egg biryani, prawn biryani, Hyderabadi biryani, Kolkata biryani, Dindigul biryani, Thalassery biryani, Ambur biryani, jeera rice, ghee rice, lemon rice, tomato rice, coconut rice, curd rice, tamarind rice, sesame rice, mango rice, bisibele bath, khichdi, risotto, paella, congee, jambalaya, jollof rice, rice and peas, bibimbap, plain rice porridge, chicken congee, seafood congee, vegetable congee, sweet rice porridge, rice pudding, kheer, phirni, sweet pongal, mango sticky rice, mochi, black rice pudding.
+
+Also include chicken rice, egg rice, prawn rice, fish rice, tofu rice, paneer rice, mushroom rice, beef rice, rice bowls, rice cooked by steaming, boiling, frying, pressure-cooking, baking, pilaf preparation, or one-pot preparation.
+
+G. Pizza and pasta
+
+Pizza varieties: Margherita, Marinara, Neapolitan, Roman, Sicilian, quattro formaggi, quattro stagioni, capricciosa, Diavola, garden vegetable, mushroom, spinach and ricotta, paneer tikka, corn and cheese, roasted vegetable, pesto vegetable, olive and feta, BBQ chicken, peri-peri chicken, chicken tikka, tandoori chicken, buffalo chicken, chicken Alfredo, garlic chicken, pepperoni, sausage, meat lovers, ham and pineapple, bacon and mushroom, beef pizza, lamb pizza, salami pizza, tuna pizza, shrimp pizza, anchovy pizza, seafood supreme, smoked salmon pizza.
+
+Pizza styles: New York, Chicago deep-dish, Detroit, St. Louis, California, New Haven, stuffed crust, pan pizza, thin crust, hand-tossed, wood-fired.
+
+Crusts: Regular, thin, thick, pan, stuffed, whole wheat, multigrain, gluten-free, cauliflower crust.
+
+Sauces: Tomato, white sauce, pesto, barbecue, Alfredo, spicy sauce.
+
+Pasta shapes: Spaghetti, penne, fusilli, farfalle, rigatoni, macaroni, linguine, fettuccine, tagliatelle, pappardelle, ravioli, tortellini, lasagna, cannelloni, gnocchi, orecchiette, orzo.
+
+Pasta preparations: Bolognese, carbonara, arrabbiata, Alfredo, pesto, aglio e olio, lasagna Bolognese, four-cheese pasta, mushroom pasta, seafood pasta, pink sauce pasta, mac and cheese, vegetarian lasagna, ravioli with vegetarian filling, tortellini with vegetarian filling, spinach pasta, chicken pasta, beef pasta, prawn pasta, squid ink pasta.
+
+H. Snacks and savoury foods
+
+Indian snacks: Samosa, Punjabi samosa, aloo samosa, paneer samosa, onion samosa, keema samosa, chicken samosa, vegetable samosa, mini samosa, cocktail samosa, baked samosa, dal kachori, pyaz kachori, matar kachori, raj kachori, khasta kachori, mawa kachori, aloo kachori, khaman dhokla, white dhokla, rava dhokla, sandwich dhokla, cheese dhokla, spinach dhokla, instant dhokla, sev puri, bhel puri, dahi puri, puchka, ragda patties, cheese vada pav, Schezwan vada pav, grilled vada pav, cheese pav bhaji, Jain pav bhaji, khada pav bhaji, masala pav, tawa pulao, Gujarati khandvi, fafda, patra, handvo, muthiya, sev khamani, khakhra, thepla, gathiya, singara, ghugni, beguni, alur chop, mochar chop, jhal muri, telebhaja, sabudana vada, thalipeeth, bhakarwadi, kanda bhaji, dabeli, litti, sattu kachori, dal pitha, thekua, khaja, chana ghugni.
+
+Potato snacks: French fries, shoestring fries, curly fries, waffle fries, crinkle-cut fries, steak fries, sweet potato fries, potato wedges, potato skins, hash browns, tater tots, potato croquettes, tornado potato, potato pancakes, aloo tikki, loaded fries, chilli cheese fries, garlic parmesan fries, truffle fries, peri-peri fries.
+
+Chips: Plain salted potato chips, ridged potato chips, sour cream and onion chips, barbecue chips, chilli chips, cheese chips, salt and vinegar chips, paprika chips, tortilla chips, nacho chips, multigrain chips, pita chips, plantain chips, banana chips, cassava chips, beetroot chips, kale chips, rice crackers.
+
+Popcorn: Salted popcorn, butter popcorn, caramel popcorn, cheese popcorn, kettle corn, chocolate popcorn, spicy popcorn, peri-peri popcorn, toffee popcorn, masala popcorn.
+
+Puffed snacks and nuts: Puffed rice, cheese puffs, corn puffs, rice puffs, makhana, roasted fox nuts, roasted almonds, salted almonds, honey almonds, cashews, masala cashews, pistachios, walnuts, peanuts, masala peanuts, candied pecans, pumpkin seeds, sunflower seeds, roasted chickpeas, trail mix, mixed nuts, sesame brittle, peanut chikki.
+
+Sandwiches: Grilled cheese, club sandwich, chicken sandwich, egg sandwich, tuna sandwich, cucumber sandwich, vegetable sandwich, paneer sandwich, Bombay sandwich, corn cheese sandwich, peanut butter sandwich, BLT, submarine sandwich, Philly cheesesteak, pulled pork sandwich, caprese sandwich, avocado toast.
+
+Wraps and rolls: Chicken wrap, paneer wrap, falafel wrap, shawarma wrap, egg wrap, tuna wrap, grilled vegetable wrap, buffalo chicken wrap, Caesar wrap, burrito wrap, kathi roll, frankie, spring roll, egg roll, chicken roll, paneer roll, cheese roll, vegetable roll, shawarma roll.
+
+Dumplings: Steamed vegetable momos, fried vegetable momos, paneer momos, cheese momos, chicken momos, pork momos, buff momos, jhol momos, tandoori momos, chilli momos, kurkure momos, chocolate momos, jiaozi, potstickers, wontons, har gow, siu mai, xiao long bao, baozi.
+
+Japanese, Korean, Thai, Vietnamese, Filipino and Indonesian snacks: Takoyaki, gyoza, onigiri, tempura vegetables, edamame, senbei, korokke, yakitori, tteokbokki, Korean corn dogs, mandu, hotteok, eomuk, pajeon, gimbap, Thai spring rolls, satay skewers, fish cakes, shrimp cakes, mango sticky rice, fresh spring rolls, fried spring rolls, banh xeo, banh bao, mini banh mi, lumpia, turon, kwek-kwek, fish balls, siomai, martabak, batagor, pempek, pisang goreng.
+
+Western snacks: Mozzarella sticks, onion rings, jalapeno poppers, chicken nuggets, chicken tenders, chicken wings, buffalo wings, fish fingers, crab cakes, deviled eggs, bruschetta, garlic bread, cheese balls, croquettes, empanadas, quesadillas, nachos, pretzels, crackers, breadsticks, hummus with pita.
+
+Packaged snacks: Digestive biscuits, Marie biscuits, glucose biscuits, cream biscuits, wafer biscuits, cheese crackers, oat biscuits, rice cakes, granola bars, cereal bars, protein bars, fruit bars, energy bars, chocolate bars, candy bars, fruit leather, dried fruit snacks, cheese puffs, salted crackers, corn puffs.
+
+I. Desserts and sweets
+
+Indian sweets: Classic gulab jamun, kala jamun, stuffed gulab jamun, dry gulab jamun, mini gulab jamun, kesar gulab jamun, rabri gulab jamun, motichoor laddu, boondi laddu, besan laddu, rava laddu, coconut laddu, atta laddu, dry fruit laddu, gond laddu, til laddu, peanut laddu, churma laddu, malai laddu, kaju katli, milk barfi, pista barfi, coconut barfi, chocolate barfi, besan barfi, anjeer barfi, mango barfi, kalakand, dodha barfi, gajar halwa, sooji halwa, moong dal halwa, atta halwa, badam halwa, Karachi halwa, pumpkin halwa, beetroot halwa, bread halwa, banana halwa, Mathura peda, Dharwad peda, kesar peda, milk peda, chocolate peda, malai peda, rasgulla, rajbhog, rasmalai, sandesh, cham cham, pantua, mishti doi, langcha, ledikeni, kheer kadam, Mysore pak, adhirasam, ariselu, payasam, palada pradhaman, ada pradhaman, sakkarai pongal, unniyappam, kozhukattai, jangiri, mohanthal, sutarfeni, shrikhand, basundi, doodh pak, kopra pak, ghughra, sukhdi, jalebi, imarti, malpua, ghevar, soan papdi, petha, modak, puran poli, phirni, kulfi, falooda.
+
+Cakes: Chocolate fudge cake, chocolate truffle cake, German chocolate cake, molten chocolate cake, devil’s food cake, chocolate lava cake, chocolate mud cake, vanilla sponge cake, vanilla butter cake, vanilla chiffon cake, vanilla cream cake, red velvet cake, red velvet cheesecake cake, Black Forest cake, eggless Black Forest cake, Black Forest gateau, pineapple cake, mango cake, strawberry cake, blueberry cake, mixed fruit cake, orange cake, lemon cake, carrot cake, coffee cake, marble cake, pound cake, chiffon cake, angel food cake, tres leches cake, opera cake, tiramisu cake, coconut cake, honey cake, rainbow cake, cheesecake cake.
+
+Cookies and biscuits: Chocolate chip cookies, double chocolate cookies, oatmeal raisin cookies, peanut butter cookies, sugar cookies, butter cookies, shortbread, gingerbread cookies, snickerdoodles, macadamia cookies, white chocolate cookies, coconut cookies, almond cookies, biscotti, fortune cookies, Parle-G, Marie biscuits, glucose biscuits, nankhatai, jeera biscuits, ajwain biscuits, coconut biscuits, khari biscuits, Osmania biscuits, Karachi biscuits, rusk, chocolate cream biscuits, vanilla cream biscuits, strawberry cream biscuits, peanut butter sandwich biscuits, chocolate wafer biscuits.
+
+Ice cream: Vanilla, chocolate, strawberry, mango, butterscotch, pistachio, coffee, mint chocolate chip, cookies and cream, rocky road, salted caramel, black currant, blueberry, raspberry, coconut, kulfi, tender coconut, malai kulfi, mango kulfi, pista kulfi, kesar kulfi, badam kulfi, chocolate kulfi, matka kulfi, falooda kulfi, plain frozen yogurt, strawberry frozen yogurt, mango frozen yogurt, chocolate frozen yogurt, Greek frozen yogurt, lemon sorbet, mango sorbet, raspberry sorbet, strawberry sorbet, passion fruit sorbet, watermelon sorbet, popsicles, ice cream sandwiches, soft serve, shaved ice, bingsu, granita, semifreddo, gelato, ice cream cake.
+
+Puddings and chilled desserts: Chocolate pudding, vanilla pudding, caramel pudding, rice pudding, bread pudding, banana pudding, chia pudding, tapioca pudding, custard pudding, mango pudding, coconut pudding, Christmas pudding, vanilla custard, fruit custard, chocolate custard, caramel custard, egg custard, baked custard, chocolate mousse, white chocolate mousse, mango mousse, strawberry mousse, lemon mousse, coffee mousse, New York cheesecake, Japanese cheesecake, Basque cheesecake, no-bake cheesecake, strawberry cheesecake, blueberry cheesecake, Oreo cheesecake, chocolate cheesecake, mango cheesecake, Lotus Biscoff cheesecake, tiramisu, panna cotta, creme brulee, creme caramel, trifle, Eton mess, pavlova, tres leches, banoffee pie.
+
+Pastries: Croissant, pain au chocolat, Danish pastry, cinnamon roll, eclair, profiterole, mille-feuille, cream puff, fruit tart, custard tart, lemon tart, apple turnover, Portuguese egg tart, cannoli, sfogliatelle, churros, beignets, doughnuts, bomboloni, palmier.
+
+Pies and crumbles: Apple pie, pumpkin pie, pecan pie, key lime pie, lemon meringue pie, blueberry pie, cherry pie, peach pie, banoffee pie, chocolate pie, coconut cream pie, pecan tart, fruit tart, apple crumble, peach crumble, berry crumble, rhubarb crumble.
+
+Chocolate desserts: Chocolate truffles, chocolate fudge, chocolate brownies, chocolate lava cake, chocolate fondant, chocolate mousse, chocolate bark, chocolate-covered strawberries, chocolate-covered almonds, chocolate pralines, chocolate souffle, chocolate salami, chocolate pudding, chocolate sandwich cake.
+
+International desserts: Mochi, daifuku, dorayaki, taiyaki, dango, anmitsu, matcha cheesecake, bingsu, hotteok, yakgwa, songpyeon, honey bread, mooncake, tangyuan, egg tarts, sesame balls, mango pomelo sago, baklava, kunafa, basbousa, maamoul, qatayef, halva, Turkish delight, luqaimat, künefe, sütlaç, revani, lokma, kazandibi, aşure, macarons, madeleines, creme brulee, clafoutis, tarte Tatin, Paris-Brest, zabaglione, affogato, churros, flan, tres leches cake, arroz con leche, alfajores, brigadeiros, cocada, sticky toffee pudding, trifle, Eton mess, bread and butter pudding, treacle tart, malva pudding, koeksisters, chin chin, puff-puff, mandazi, paçoca, bolo de rolo, halo-halo, leche flan, turon, ube halaya, bibingka, puto.
+
+J. Bakery
+
+Bread: White bread, whole wheat bread, multigrain bread, sourdough, rye bread, brioche, baguette, ciabatta, pita, bagel, English muffin, focaccia, lavash, tortilla, breadsticks, garlic bread, rusks.
+
+Other bakery foods: Muffins, cupcakes, brownies, scones, doughnuts, pretzels, quiche, tarts, pies, croissants, pastries, cinnamon rolls, éclairs, Danish pastries, fruit turnovers.
+
+K. Beverages
+
+Tea: Black tea, English breakfast tea, Earl Grey, Darjeeling tea, Assam tea, Ceylon tea, green tea, jasmine tea, sencha, matcha, genmaicha, white tea, oolong tea, pu-erh tea, masala chai, ginger tea, cardamom tea, cinnamon tea, lemon tea, mint tea, hibiscus tea, chamomile tea, peppermint tea, Kashmiri kahwa, Thai milk tea, Hong Kong milk tea, Moroccan mint tea, iced tea, peach iced tea, lemon iced tea.
+
+Coffee: Espresso, double espresso, Americano, cappuccino, latte, flat white, mocha, macchiato, cortado, ristretto, lungo, affogato, cold brew, nitro cold brew, iced coffee, iced latte, iced mocha, frappe, blended coffee, Vietnamese coffee, Turkish coffee, Arabic coffee, South Indian filter coffee, instant coffee, decaf coffee, Irish coffee.
+
+Milkshakes: Vanilla milkshake, chocolate milkshake, strawberry milkshake, banana milkshake, mango milkshake, Oreo milkshake, coffee milkshake, butterscotch milkshake, peanut butter milkshake, caramel milkshake, pistachio milkshake, blueberry milkshake, black currant milkshake, rose milkshake, dates milkshake, dry fruit milkshake, Nutella milkshake, cookies and cream milkshake.
+
+Lassi and traditional drinks: Sweet lassi, salted lassi, mango lassi, rose lassi, strawberry lassi, banana lassi, kesar lassi, dry fruit lassi, chaas, masala buttermilk, jaljeera, aam panna, shikanji, nimbu pani, sattu sharbat, kokum sherbet, bel sherbet, thandai, badam milk, rose milk, turmeric milk, panakam, sol kadhi, sugarcane juice, tender coconut water, barley water.
+
+Bubble tea: Classic milk tea, brown sugar milk tea, taro milk tea, matcha bubble tea, Thai milk tea, strawberry bubble tea, mango bubble tea, passion fruit bubble tea, peach bubble tea, honeydew bubble tea, chocolate bubble tea, coffee bubble tea, jasmine milk tea, fruit tea with popping boba.
+
+Lemonades and coolers: Classic lemonade, pink lemonade, mint lemonade, strawberry lemonade, raspberry lemonade, blueberry lemonade, watermelon lemonade, peach lemonade, ginger lemonade, cucumber lemonade, sparkling lemonade, lavender lemonade, lime soda, mint lime soda.
+
+Fruit juices: Orange juice, Valencia orange juice, blood orange juice, mandarin orange juice, sweet lime juice, lemon juice, lime juice, clear apple juice, cloudy apple juice, green apple juice, Alphonso mango juice, Kesar mango juice, Totapuri mango juice, mixed mango juice, pineapple juice, watermelon juice, muskmelon juice, papaya juice, guava juice, pomegranate juice, grape juice, cranberry juice, blueberry juice, strawberry juice, raspberry juice, blackberry juice, kiwi juice, passion fruit juice, dragon fruit juice, lychee juice, coconut water, sugarcane juice, amla juice, jamun juice, bael juice, kokum juice.
+
+Mixed juices: Orange-carrot, apple-beetroot, pineapple-mint, watermelon-lime, mango-orange, tropical blend, berry blend, green apple-cucumber.
+
+Smoothies: Banana smoothie, mango smoothie, strawberry smoothie, strawberry-banana smoothie, blueberry smoothie, mixed berry smoothie, pineapple smoothie, tropical smoothie, avocado smoothie, green smoothie, spinach-banana smoothie, peanut butter-banana smoothie, chocolate-banana smoothie, coffee smoothie, protein smoothie, oats smoothie, dates smoothie, dragon fruit smoothie, coconut smoothie.
+
+Soft drinks: Cola, diet cola, zero-sugar cola, lemon-lime soda, orange soda, grape soda, ginger ale, root beer, cream soda, tonic water, soda water, sparkling mineral water, flavoured sparkling water, energy drinks, sports drinks, electrolyte drinks.
+
+Other beverages: Hot chocolate, iced chocolate, matcha latte, chai latte, turmeric latte, golden milk, kombucha, kefir drink, probiotic drinks, aloe vera drink, malted drinks, protein shakes, meal replacement shakes, slushies, mocktails, fruit punches.
+
+Mocktails: Virgin mojito, strawberry mojito, blueberry mojito, watermelon mojito, virgin piña colada, Shirley Temple, fruit punch, sunset cooler, cucumber mint cooler, cranberry spritzer, mango mule, passion fruit cooler, virgin sangria, sparkling lemonade, tropical sunrise.
+
+L. Dairy and eggs
+
+Milk: Whole milk, skimmed milk, toned milk, low-fat milk, lactose-free milk, buffalo milk, goat milk, almond milk, soy milk, oat milk, coconut milk.
+
+Plant-based milk must be distinguished from dairy milk.
+
+Cheese: Cheddar, mozzarella, Parmesan, feta, ricotta, cottage cheese, cream cheese, Gouda, Brie, blue cheese, provolone, paneer, halloumi.
+
+Yogurt: Plain yogurt, Greek yogurt, skyr, flavoured yogurt, probiotic yogurt, hung curd, labneh.
+
+Egg preparations: Boiled, soft-boiled, hard-boiled, fried, sunny-side-up, scrambled, poached, omelette, masala omelette, egg bhurji, egg curry, deviled eggs, Scotch eggs, egg salad, Eggs Benedict, frittata, quiche, shakshuka.
+
+M. Salads
+
+Garden salad, cucumber salad, tomato salad, Greek salad, Caesar salad, coleslaw, cabbage salad, beetroot salad, carrot salad, sprouts salad, kachumber, chicken salad, egg salad, tuna salad, shrimp salad, paneer salad, tofu salad, chickpea salad, kidney bean salad, lentil salad, quinoa salad, couscous salad, tabbouleh, rice salad, pasta salad, barley salad, Caprese salad, Niçoise salad, Waldorf salad, Cobb salad, fattoush, panzanella, Olivier salad, som tam, Mexican corn salad, Japanese seaweed salad, watermelon feta salad, avocado salad.
+
+Dressings: Lemon olive oil, vinaigrette, ranch, Caesar, honey mustard, yogurt dressing, tahini, sesame dressing, balsamic.
+
+N. Soups
+
+Indian: Tomato soup, sweet corn soup, rasam, mulligatawny, dal soup, lentil soup, spinach soup, chicken shorba.
+
+Chinese: Hot and sour soup, Manchow soup, sweet corn soup, wonton soup, egg drop soup, clear vegetable soup, chicken noodle soup.
+
+Italian: Minestrone, ribollita, pasta e fagioli, Italian wedding soup, tomato basil soup.
+
+American and European: Clam chowder, chicken noodle soup, French onion soup, broccoli cheddar soup, potato leek soup, split pea soup, cream of mushroom soup.
+
+Asian: Miso soup, ramen broth, tom yum, tom kha, pho, laksa, kimchi soup, sundubu jjigae.
+
+Other: Pumpkin soup, butternut squash soup, mushroom soup, seafood chowder, gazpacho, borscht, harira, tortilla soup, black bean soup, chicken soup, beef soup.
+
+Preparation styles: Clear, broth-based, creamy, pureed, chunky, cold, spicy, noodle-based.
+
+O. Additional global categories
+
+Include these additional searchable food groups:
+
+* Sauces and condiments: Ketchup, mayonnaise, mustard, chutneys, salsa, pesto, hummus, tahini, soy sauce, hot sauce.
+* Pickles and fermented foods: Indian achar, kimchi, sauerkraut, pickled cucumber, olives, fermented vegetables.
+* Legumes: Chickpeas, kidney beans, black beans, lentils, mung beans, black-eyed peas, pigeon peas, soybeans.
+* Nuts and seeds: Almonds, cashews, pistachios, walnuts, peanuts, chia seeds, flaxseeds, pumpkin seeds, sunflower seeds.
+* Meal bowls: Buddha bowl, poke bowl, burrito bowl, grain bowl, protein bowl, smoothie bowl.
+* Frozen and ready foods: Frozen pizza, instant noodles, frozen dumplings, ready-made curries, frozen parathas, microwave rice.
+
+5. FOOD CATALOGUE COMPLETENESS REQUIREMENTS
+
+The food catalogue above is the required initial dataset. Implement every named item, not just the first few entries in each category.
+
+Do not stop after creating the UI. Populate the actual database and connect the UI to it.
+
+Use a data-driven architecture. Avoid writing separate hardcoded dropdown lists for every food in frontend code.
+
+Requirements:
+
+1. Preserve all supplied food names and varieties.
+2. Where the same food appears in multiple cuisine or dietary categories, link it to one canonical food record while retaining its category associations.
+3. Preserve genuinely different recipes as separate food varieties.
+4. Preserve cultivar names as separate records linked to the parent fruit or rice type.
+5. Support aliases, regional spellings, transliterations, and common alternative names.
+6. Support searching by category, main food, variety, ingredient, cuisine, dietary classification, and preparation method.
+7. Allow new foods and varieties to be added without modifying frontend code.
+8. Do not claim the catalogue contains every food in the world. It must contain every supplied entry and support continued expansion.
+
+Do not confuse a food’s ingredient, cultivar, dish, preparation, product brand, and cuisine. Model them separately where appropriate.
+
+6. DATABASE DESIGN
+
+Use the database system already present in the project. If the project uses a relational database, extend its existing schema rather than creating a conflicting second database.
+
+Recommended logical entities:
+
+FoodCategory
+
+* id
+* name
+* parent_category_id
+* description
+
+MainFood
+
+* id
+* canonical_name
+* category_id
+* food_type
+* cuisine
+* default_unit
+* is_active
+
+FoodVariety
+
+* id
+* main_food_id
+* canonical_name
+* description
+* preparation_type
+* cuisine
+* dietary_classification
+* is_active
+
+FoodAlias
+
+* id
+* food_or_variety_id
+* alias
+* language
+* region
+
+FoodIngredient
+
+* id
+* food_or_variety_id
+* ingredient_name
+* ingredient_role
+
+FoodNutrition
+
+* id
+* food_or_variety_id
+* preparation_type
+* data_source
+* source_reference
+* serving_quantity
+* serving_unit
+* edible_weight_grams
+* calories_kcal
+* protein_g
+* carbohydrates_g
+* total_fat_g
+* saturated_fat_g
+* fibre_g
+* sugar_g
+* sodium_mg
+* verified_status
+
+Meal
+
+* id
+* user_id
+* meal_name
+* meal_date
+* created_at
+
+MealItem
+
+* id
+* meal_id
+* food_or_variety_id
+* quantity
+* unit
+* edible_weight_grams
+* nutrition_snapshot
+
+Use appropriate foreign keys, indexes, constraints, and transactions.
+
+Adapt these logical entities to the current project. Do not duplicate existing tables unnecessarily.
+
+7. NUTRITION DATA REQUIREMENTS
+
+Every selected food variety must have its own nutrition record where reliable data is available.
+
+Required fields:
+
+* Calories in kcal
+* Protein in grams
+* Carbohydrates in grams
+* Total fat in grams
+* Saturated fat in grams
+* Fibre in grams
+* Sugar in grams
+* Sodium in milligrams
+* Serving size
+* Serving unit
+* Edible weight in grams
+* Preparation method
+* Nutrition data source
+* Verification status
+
+Use reliable nutrition sources, such as USDA FoodData Central and appropriate official Indian food composition data. Use other authoritative sources where required for regional or international foods.
+
+Never invent exact nutritional values for foods without data. Mark unavailable values clearly and allow the database to be updated when verified data becomes available.
+
+Do not assign the same nutrition values to all varieties of chicken, rice, pizza, fruit, or other foods.
+
+Nutrition must account for:
+
+* Raw versus cooked food
+* Different cuts and species
+* Different recipes and ingredients
+* Cooking oil, butter, sauces and dressings
+* Skin-on versus skinless
+* Bone-in versus boneless
+* Fresh versus dried fruit
+* Sweetened versus unsweetened drinks
+* Different serving weights
+* Brand-specific packaged foods when applicable
+
+Where a composite dish lacks verified nutrition, calculate an estimate from its known ingredients and amounts, label it as estimated, and preserve its calculation method.
+
+8. SEARCH, FILTERING AND SELECTION LOGIC
+
+The food-selection system must behave as follows:
+
+1. User selects a food category.
+2. User searches for or selects a main food.
+3. The system loads only the varieties associated with that main food.
+4. User searches for or selects a specific variety.
+5. Applicable preparation options appear.
+6. User enters the amount consumed using a suitable unit.
+7. The application retrieves the nutrition record for that exact variety and preparation.
+8. The application calculates nutrition for the selected quantity.
+9. User adds the food to the current meal.
+10. The selected food appears in a text-only meal list.
+11. User can add multiple different foods to the same meal.
+12. User can edit or remove individual meal items.
+13. Build Meal calculates the total nutrition for all selected items.
+
+Implement case-insensitive search, partial-name matching, alias matching, and pagination or virtualized lists if the catalogue becomes large.
+
+Do not require the user to scroll through thousands of entries to find a food.
+
+Do not show unrelated varieties, duplicate dropdown options, blank entries, broken selections, or mismatched food names.
+
+9. MULTI-FOOD MEAL BUILDER
+
+Allow users to build one meal from multiple foods.
+
+Example:
+
+* Steamed white rice — 200 g
+* Chicken curry — 150 g
+* Cucumber salad — 100 g
+* Mango — 150 g
+* Unsweetened lemon water — 250 ml
+
+Calculate and display the combined:
+
+* Calories
+* Protein
+* Carbohydrates
+* Fat
+* Saturated fat
+* Fibre
+* Sugar
+* Sodium
+
+Calculate totals from each selected item’s quantity-adjusted nutrition values.
+
+The same food may be added more than once with different quantities or preparation methods when appropriate.
+
+Keep the individual entries visible so users can identify what contributes to their meal totals.
+
+10. VEGETARIAN, VEGAN AND NON-VEGETARIAN CLASSIFICATION
+
+Classify foods according to their actual ingredients rather than their names alone.
+
+Use at least these classifications:
+
+* Vegetarian
+* Vegan
+* Non-vegetarian
+* Egg-containing
+* Dairy-containing
+* Plant-based
+* Mixed or conditional
+* Unknown pending ingredient verification
+
+Rules:
+
+* Vegetarian excludes meat, fish, seafood and animal flesh.
+* Vegan excludes animal-derived ingredients, including meat, fish, eggs, dairy and honey.
+* Egg-containing foods must be distinguishable from foods containing meat.
+* Non-vegetarian includes meat, poultry, fish, seafood and other animal flesh.
+* Mixed dishes must be classified using their actual ingredients.
+* Kimchi, sauces, soups, curry bases, stocks and other foods must not be labelled vegetarian or vegan without checking their ingredients.
+
+Allow filtering by dietary classification.
+
+11. BIOFIT FOOD IMAGE ANALYSIS MUST REMAIN SEPARATE
+
+This requirement concerns the food-selection database and its user interface.
+
+Remove images from:
+
+* Select Main Food
+* Select Variety
+* Food search results
+* Food dropdowns
+* Food cards
+* Meal-builder selection lists
+* Food-selection history where thumbnails are displayed
+
+Do not use an image search API, image-generation API, or external image URL to populate the food-selection catalogue.
+
+If the existing application has a separate food-photo analysis feature, preserve that feature unless removing it is explicitly necessary for this change. Its camera or upload input is distinct from the text-only food selection system.
+
+Do not automatically replace an uploaded food image with a guessed database item without showing the predicted identification and allowing the user to correct it.
+
+12. CALORIE-BASED EXERCISE RECOMMENDATIONS
+
+Integrate the food database with BioFit’s existing exercise recommendation functionality.
+
+After a meal is built, use the calculated total calorie intake as one input for exercise recommendations.
+
+Display:
+
+* Total meal calories
+* Recommended activity options
+* Estimated activity duration
+* Estimated calories burned
+* The assumptions used for each estimate
+
+Calculate exercise estimates using appropriate activity intensity and, when available, the user’s body weight and other relevant inputs.
+
+Do not claim that exercise recommendations exactly cancel out food calories. Exercise calorie estimates are approximate, and food intake should not be treated as requiring compensatory exercise.
+
+Do not recommend exercise using calorie totals alone. Consider safety constraints and the user’s stated fitness goals.
+
+13. DATABASE SEEDING AND MIGRATION
+
+Inspect the existing project before implementation.
+
+1. Identify the existing database, models, routes, frontend files, and food-selection logic.
+2. Preserve existing users, accounts, meals, food history, and other stored data.
+3. Create a migration or safe schema update.
+4. Import the entire supplied master catalogue into the database.
+5. Use stable identifiers and idempotent seed scripts.
+6. Prevent duplicate entries when the application is restarted.
+7. Keep regional names and aliases searchable.
+8. Validate foreign keys and category-to-variety relationships.
+9. Provide a repeatable command or startup procedure to seed missing records.
+10. Do not delete existing data or overwrite user-created food entries without a migration plan.
+
+The import must not depend on the user manually entering thousands of foods through the interface.
+
+14. AUTOMATED VALIDATION
+
+Create automated tests that verify:
+
+* Every supplied catalogue entry has been imported.
+* Every variety points to the correct main food.
+* Every food has valid category relationships.
+* Duplicate canonical records are handled correctly.
+* Aliases return the expected food.
+* Search returns relevant matches.
+* Main-food selection filters varieties correctly.
+* No food-selection component renders images.
+* Nutrition is retrieved for the selected variety rather than an unrelated parent food.
+* Different preparations can have different nutrition records.
+* Multi-food meal totals are calculated correctly.
+* Changing a quantity updates the nutrition totals.
+* Removing a meal item updates the totals.
+* Missing nutrition data is clearly identified.
+* Dietary classifications use the actual ingredients where known.
+* Database seeding is repeatable.
+* Existing project functionality continues to work.
+
+Produce a validation report containing:
+
+* Total unique food categories
+* Total main foods
+* Total specific varieties
+* Total aliases
+* Total nutrition records
+* Number of verified nutrition records
+* Number of records awaiting nutrition data
+* Number of duplicate or conflicting records resolved
+* Number of invalid food-to-variety relationships
+
+Do not fabricate these counts. Calculate them from the actual database.
+
+15. FINAL ACCEPTANCE CRITERIA
+
+The implementation is complete only when:
+
+1. Every food and variety supplied in this prompt has been imported or accounted for in the import report.
+2. All the listed food families and international cuisines are searchable.
+3. Each main food displays only its own relevant varieties.
+4. The user can select multiple foods and build a complete meal.
+5. Nutrition is calculated from the selected variety, preparation, and quantity.
+6. Missing nutrition values are not fabricated.
+7. The entire food-selection interface is text-only, with no food images or image placeholders.
+8. The database can be expanded without rewriting the frontend.
+9. Existing BioFit features continue working.
+10. The project runs using its existing startup method and environment.
+11. Database migrations and seed operations are documented.
+12. Automated tests verify the catalogue, selection logic, nutrition calculations, and absence of images.
+
+Before finishing, inspect the final code, execute the available tests, resolve errors, and provide a concise implementation report with the actual files changed, database migration details, imported record counts, nutrition data coverage, and any remaining limitations.
+
+Do not return only a demonstration, mockup, sample array, or frontend-only implementation. Implement the complete catalogue in the actual project database and connect it to the working application.
